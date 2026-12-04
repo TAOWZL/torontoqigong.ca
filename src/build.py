@@ -54,8 +54,7 @@ def business_schema():
 def teacher_schema():
     return {"@type":"Person","@id":SITE["domain"]+"/#teacher","name":"Zachary Lui","image":SITE["domain"]+"/assets/img/zachary-lui-480.jpg","jobTitle":"Qigong and neigong teacher",
             "worksFor":{"@id":SITE["domain"]+"/#school"},"knowsAbout":["Qigong","Neigong"],
-            "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"license","name":"Registered Acupuncturist",
-              "recognizedBy":{"@type":"Organization","name":"College of Traditional Chinese Medicine Practitioners and Acupuncturists of Ontario","alternateName":"CTCMPAO"}}}
+            "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"certificate","name":"Master of Medical Qigong"}}
 
 def webpage_schema(url, title, desc):
     return {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"en-CA",
