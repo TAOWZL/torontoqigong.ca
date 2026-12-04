@@ -32,7 +32,7 @@ def business_schema():
          "addressRegion":SITE["region"],"addressCountry":SITE["country"]}
     if SITE["postal"]: a["postalCode"] = SITE["postal"]
     s = {"@type":["LocalBusiness","EducationalOrganization"],"@id":SITE["domain"]+"/#school",
-         "name":SITE["name"],"url":SITE["domain"]+"/","telephone":SITE["phone_e164"],"email":SITE["email"],
+         "name":SITE["name"],"url":SITE["domain"]+"/","image":SITE["domain"]+"/assets/img/fragrant-qigong-1080.jpg","telephone":SITE["phone_e164"],"email":SITE["email"],
          "address":a,"areaServed":["Toronto","Riverdale","Leslieville","East York","Canada"],
          "knowsAbout":["Qigong","Neigong","Baduanjin (Eight Pieces of Brocade)","Fragrant Qigong (Xianggong)","Yijinjing (Sinew Changing Classic)","Huangdi Yinfu Jing"],
          "parentOrganization":{"@type":"Organization","name":SITE["operator"],"url":"https://wujixuan.ca/"},
@@ -51,7 +51,7 @@ def business_schema():
 
 
 def teacher_schema():
-    return {"@type":"Person","@id":SITE["domain"]+"/#teacher","name":"Zachary Lui","jobTitle":"Qigong and neigong teacher",
+    return {"@type":"Person","@id":SITE["domain"]+"/#teacher","name":"Zachary Lui","image":SITE["domain"]+"/assets/img/zachary-lui-480.jpg","jobTitle":"Qigong and neigong teacher",
             "worksFor":{"@id":SITE["domain"]+"/#school"},"knowsAbout":["Qigong","Neigong"],
             "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"license","name":"Registered Acupuncturist",
               "recognizedBy":{"@type":"Organization","name":"College of Traditional Chinese Medicine Practitioners and Acupuncturists of Ontario","alternateName":"CTCMPAO"}}}
@@ -120,7 +120,10 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="website">
-<meta property="og:image" content="{SITE['domain']}/assets/og.png">
+<meta property="og:image" content="{SITE['domain']}/assets/img/og-class.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zachary Lui demonstrating Fragrant Qigong at Toronto Qigong">
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>
