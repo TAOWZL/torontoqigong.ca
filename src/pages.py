@@ -7,7 +7,7 @@ YIN_SOURCE = """<figure class="source">
 
 INDEX_FAQ = [
  ("Where is Toronto Qigong?", "255 Broadview Ave, ground floor, Toronto. Use the commercial door. The door beside it is residential."),
- ("When is the group class?", "Saturdays from 10 to 11 am. It runs in person at 255 Broadview and live online at the same time."),
+ ("When is the group class?", "Saturdays from 10 to 11 am. It runs in person at 255 Broadview and live online at the same time. New students take their first two classes in person. If you can only join online, start with a one-hour private lesson online."),
  ("How much does it cost?", "A trial class is $20, tax included. After the trial, a single drop-in class is $30 plus HST. Ongoing students join the Silver membership at $150 plus HST per month."),
  ("What level is the class?", "Each class covers three to five movements, and the coaching is given to each person at their own level."),
  ("Is this qigong or neigong?", "Both words apply. We teach neigong, the internal side of practice, and we teach it through qigong forms."),
@@ -45,8 +45,8 @@ INDEX_BODY = f"""
 </section>
 <section class="way">
 <h3><a href="/online-qigong-class.html">Online class</a></h3>
-<p class="way-meta">Saturdays, 10 am Eastern<br>Live, from anywhere</p>
-<p>The Saturday class streamed live, with the same coaching in real time.</p>
+<p class="way-meta">Saturdays, 10 am Eastern<br>Starts with one private lesson</p>
+<p>The Saturday class streamed live, with the same coaching in real time, after a one-hour private lesson online.</p>
 </section>
 </div>
 
@@ -68,7 +68,7 @@ CLASS_FAQ = [
  ("Can I drop in after the trial?", "Yes. A drop-in class is $30 plus HST. For weekly training, the Silver membership at $150 plus HST a month covers every Saturday class and more."),
  ("What if I miss a Saturday?", "Come the next one. The membership is monthly and missed classes do not carry into the next month."),
  ("How fast are the movements?", "Slow, and done standing. Most of the class is attention and coaching."),
- ("Can I come in person some weeks and online others?", "Yes. It is the same class at the same time, so you choose each week."),
+ ("Can I come in person some weeks and online others?", "Yes, after your first two classes, which are in person. It is the same class at the same time, so from then on you choose each week."),
 ]
 
 CLASS_BODY = """
@@ -85,7 +85,7 @@ CLASS_BODY = """
 <p>If you are looking for a long flowing set done mainly as exercise, a tai chi class may suit you better. This class spends its time on what each movement does to your state.</p>
 
 <h2>Booking the trial</h2>
-<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial online</a> (tax included, paid by card). The confirmation page gives the address and the Zoom link. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
+<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial</a> (tax included, paid by card). Your trial and your second class are in person at 255 Broadview Ave; after that you can join online any week. If you can only join online, start with a one-hour private lesson online: text 416-595-5525. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
 <p>Keep reading: <a href="/what-is-neigong.html">what neigong is and how we teach it</a>, <a href="/online-qigong-class.html">joining the Saturday class online</a>, and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
@@ -116,12 +116,12 @@ PRIVATE_BODY = """
 
 ONLINE_FAQ = [
  ("What do I need for the online class?", "A device that can join a live class, a stable connection, and enough floor space to stand and step."),
- ("Does the online class cost the same?", "Yes. Trial $20, tax included, then a $30 plus HST drop-in or the Silver membership at $150 plus HST a month."),
+ ("How do I start online?", "With a one-hour private lesson online, which sets up the method so the live class works from home. After that, join the Saturday class live with the Silver membership at $150 plus HST a month, or a $30 plus HST drop-in. The $20 trial is for in-person students."),
  ("What time zone is the class in?", "Toronto time, Eastern. Saturdays from 10 to 11 am."),
 ]
 
 ONLINE_BODY = """
-<p>The Saturday neigong class streams live from our Toronto school every week. Online students join the same class as the people in the room, at the same time.</p>
+<p>The Saturday neigong class streams live from our Toronto school every week. Online students join the same class as the people in the room, at the same time. Online students start with one private lesson online, so the method is set before the first live class.</p>
 
 
 <h2>Why the class is live</h2>
@@ -134,7 +134,7 @@ ONLINE_BODY = """
 <p>One-to-one lessons are also available online, Tuesday to Sunday by appointment. They use the same five-senses method as in person. <a href="/private-qigong-lessons.html">How private lessons work.</a></p>
 
 <h2>Booking</h2>
-<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial online</a> by card from anywhere. The Zoom link is on the confirmation page. To stay on, <a href="https://buy.stripe.com/9B600i36C6Wn26Wf573Nm0j">join the Silver membership</a>.</p>
+<p>Text 416-595-5525 to book your one-hour private lesson online. After it, you join the Saturday class live. To stay on, <a href="https://buy.stripe.com/9B600i36C6Wn26Wf573Nm0j">join the Silver membership</a>.</p>
 <p>Keep reading: <a href="/neigong-class.html">what happens in the Saturday neigong class</a> and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
@@ -150,7 +150,7 @@ COST_BODY = """
 <p>Three prices cover the group program.</p>
 
 <div class="price"><h3>Trial class</h3><div class="amt">$20 <small>tax included</small></div>
-<div><p>One Saturday neigong class, in person or online. The way to find out if the method suits you before committing to a month.</p><p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the trial</a></p></div></div>
+<div><p>One Saturday neigong class in person at 255 Broadview Ave. New students take their first two classes in person; online-only students start with a one-hour private lesson instead.</p><p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the trial</a></p></div></div>
 
 <div class="price"><h3>Drop-in class</h3><div class="amt">$30 <small>+ HST</small></div>
 <div><p>One Saturday neigong class after your trial, in person or online, with no monthly commitment. Text or call 416-595-5525 to book; pay in person or by e-transfer.</p></div></div>
@@ -234,14 +234,14 @@ FORMS_FAQ = [
 
 PAGES = [
  dict(slug="index.html",
-      cta_h="Try one Saturday", cta_p="The trial is $20, tax included, at 255 Broadview or online. Text or call 416-595-5525 with your name and whether you will come in person or join online.",
+      cta_h="Try one Saturday", cta_p="The $20 trial is in person at 255 Broadview, tax included. Joining only online: start with a one-hour private lesson. Text or call 416-595-5525 with your name.",
       title="Toronto Qigong | Neigong Classes in Riverdale and Online",
       desc="Neigong and qigong classes in Toronto and live online. Saturday 10 to 11 am at 255 Broadview Ave or from anywhere. Private lessons in person or online.",
       h1="Qigong and neigong classes in Toronto and online",
       lede="A Saturday neigong class at 255 Broadview Ave in Riverdale, in person and live online. Three to five movements per class, each one coached.",
       body=INDEX_BODY, faqs=INDEX_FAQ),
  dict(slug="neigong-class.html",
-      cta_h="Book this Saturday", cta_p="Text 416-595-5525 with your name and in person or online. Class starts at 10 am.",
+      cta_h="Book this Saturday", cta_p="Text 416-595-5525 with your name. New students come in person for their first two classes. Class starts at 10 am.",
       title="Saturday Neigong Class in Toronto | Toronto Qigong",
       desc="Saturday neigong class, 10 to 11 am, at 255 Broadview Ave, Toronto, and online. 3 to 5 coached qigong movements per class. Trial $20, tax included.",
       h1="Saturday neigong class",
@@ -255,9 +255,9 @@ PAGES = [
       lede="One-to-one coaching at 255 Broadview Ave or online, Tuesday to Sunday. Built around the state you want to train.",
       body=PRIVATE_BODY, faqs=PRIVATE_FAQ),
  dict(slug="online-qigong-class.html",
-      cta_h="Join online this Saturday", cta_p="Text 416-595-5525 and say you are joining online. The trial is $20, tax included.",
+      cta_h="Start online with a private lesson", cta_p="Text 416-595-5525 to book a one-hour private lesson online. After it, join the Saturday class live.",
       title="Online Qigong and Neigong Classes, Live | Toronto Qigong",
-      desc="Live online neigong and qigong classes taught from Toronto: the Saturday group class at 10 am Eastern and one-to-one private lessons. Trial $20, tax included.",
+      desc="Live online neigong and qigong classes taught from Toronto: the Saturday group class at 10 am Eastern and one-to-one private lessons. Start with one private lesson.",
       h1="Online qigong and neigong classes",
       lede="The Saturday class streams live from Toronto, coached in real time, Saturdays 10 to 11 am Eastern.",
       body=ONLINE_BODY, faqs=ONLINE_FAQ),
