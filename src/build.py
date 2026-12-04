@@ -34,13 +34,14 @@ def business_schema():
     s = {"@type":["LocalBusiness","EducationalOrganization"],"@id":SITE["domain"]+"/#school",
          "name":SITE["name"],"url":SITE["domain"]+"/","telephone":SITE["phone_e164"],"email":SITE["email"],
          "address":a,"areaServed":["Toronto","Riverdale","Leslieville","East York","Canada"],"availableChannel":{"@type":"ServiceChannel","name":"Live online classes","serviceUrl":"https://torontoqigong.ca/online-qigong-class.html"},
+         "knowsAbout":["Qigong","Neigong","Baduanjin (Eight Pieces of Brocade)","Fragrant Qigong (Xianggong)","Yijinjing (Sinew Changing Classic)","Huangdi Yinfu Jing"],
          "parentOrganization":{"@type":"Organization","name":SITE["operator"],"url":"https://wujixuan.ca/"},
          "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"11:00"}],
          "description":"Neigong and qigong classes in Toronto at 255 Broadview Ave and live online. Saturday group class in person and online, private lessons in person or online through the week.",
          "makesOffer":[
-           {"@type":"Offer","name":"Trial class","price":"20.00","priceCurrency":"CAD","description":"One Saturday neigong class. Plus HST."},
+           {"@type":"Offer","name":"Trial class","price":"20.00","priceCurrency":"CAD","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":False},"description":"One Saturday neigong class. Plus HST."},
            {"@type":"Offer","name":"Monthly neigong subscription","price":"150.00","priceCurrency":"CAD",
-            "priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH"},
+            "priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False},
             "description":"Saturday class every week, the other group classes on the schedule, plus one 1-hour Reiki session or one 30-minute divination coaching session each month. Plus HST."}]}
     if SITE["sameAs"]: s["sameAs"] = SITE["sameAs"]
     if SITE.get("geo"):
@@ -49,9 +50,22 @@ def business_schema():
     return s
 
 
+def teacher_schema():
+    return {"@type":"Person","@id":SITE["domain"]+"/#teacher","name":"Zachary Lui","jobTitle":"Qigong and neigong teacher",
+            "worksFor":{"@id":SITE["domain"]+"/#school"},"knowsAbout":["Qigong","Neigong"],
+            "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"license","name":"Registered Acupuncturist",
+              "recognizedBy":{"@type":"Organization","name":"College of Traditional Chinese Medicine Practitioners and Acupuncturists of Ontario","alternateName":"CTCMPAO"}}}
+
+def webpage_schema(url, title, desc):
+    return {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"en-CA",
+            "isPartOf":{"@id":SITE["domain"]+"/#website"},"about":{"@id":SITE["domain"]+"/#school"},"dateModified":TODAY}
+
+def website_schema():
+    return {"@type":"WebSite","@id":SITE["domain"]+"/#website","url":SITE["domain"]+"/","name":SITE["name"],"inLanguage":"en-CA","publisher":{"@id":SITE["domain"]+"/#school"}}
+
 def course_schema():
     sched={"@type":"Schedule","repeatFrequency":"P1W","byDay":"https://schema.org/Saturday","startTime":"10:00","endTime":"11:00","duration":"PT1H","scheduleTimezone":"America/Toronto"}
-    return {"@type":"Course","@id":SITE["domain"]+"/#saturday-class","name":"Saturday Neigong Class","description":"A one-hour neigong class taught through qigong forms. Three to five movements per class, with coaching on the energetics of each.","provider":{"@id":SITE["domain"]+"/#school"},
+    return {"@type":"Course","@id":SITE["domain"]+"/#saturday-class","name":"Saturday Neigong Class","description":"A one-hour neigong class taught through qigong forms. Three to five movements per class, with coaching on the energetics of each.","provider":{"@id":SITE["domain"]+"/#school"},"instructor":{"@id":SITE["domain"]+"/#teacher"},"inLanguage":"en",
             "offers":[{"@type":"Offer","category":"Trial","price":"20.00","priceCurrency":"CAD"},{"@type":"Offer","category":"Subscription","price":"150.00","priceCurrency":"CAD"}],
             "hasCourseInstance":[
               {"@type":"CourseInstance","courseMode":"onsite","courseSchedule":sched,"location":{"@type":"Place","name":"Toronto Qigong","address":{"@type":"PostalAddress","streetAddress":SITE["street"],"addressLocality":SITE["city"],"addressRegion":SITE["region"],"addressCountry":SITE["country"]}}},
@@ -71,7 +85,10 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
         graph.append({"@type":"BreadcrumbList","itemListElement":[
             {"@type":"ListItem","position":1,"name":"Toronto Qigong","item":SITE["domain"]+"/"},
             {"@type":"ListItem","position":2,"name":h1,"item":url}]})
-    if slug in ('index.html','neigong-class.html','online-qigong-class.html'): graph.append(course_schema())
+    if slug != "404.html":
+        graph.append(webpage_schema(url, title, desc))
+    if slug == "index.html": graph.append(website_schema())
+    if slug in ('index.html','neigong-class.html','online-qigong-class.html'): graph.extend([course_schema(), teacher_schema()])
     if faqs: graph.append(faq_schema(faqs))
     if extra_schema: graph.extend(extra_schema)
     ld = json.dumps({"@context":"https://schema.org","@graph":graph}, ensure_ascii=False, separators=(",",":"))
