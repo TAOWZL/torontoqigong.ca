@@ -39,7 +39,7 @@ def business_schema():
          "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"11:00"}],
          "description":"Neigong and qigong classes in Toronto at 255 Broadview Ave and live online. Saturday group class in person and online, private lessons in person or online through the week.",
          "makesOffer":[
-           {"@type":"Offer","name":"Trial class","price":"20.00","priceCurrency":"CAD","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":False},"description":"One Saturday neigong class. Plus HST."},
+           {"@type":"Offer","name":"Trial class","price":"20.00","priceCurrency":"CAD","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":True},"description":"One Saturday neigong class. HST included."},
            {"@type":"Offer","name":"Monthly neigong subscription","price":"150.00","priceCurrency":"CAD",
             "priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False},
             "description":"Saturday class every week, the other group classes on the schedule, plus one 1-hour Reiki session or one 30-minute divination coaching session each month. Plus HST."}]}
@@ -66,7 +66,7 @@ def website_schema():
 def course_schema():
     sched={"@type":"Schedule","repeatFrequency":"P1W","byDay":"https://schema.org/Saturday","startTime":"10:00","endTime":"11:00","duration":"PT1H","scheduleTimezone":"America/Toronto"}
     return {"@type":"Course","@id":SITE["domain"]+"/#saturday-class","name":"Saturday Neigong Class","description":"A one-hour neigong class taught through qigong forms. Three to five movements per class, with coaching on the energetics of each.","provider":{"@id":SITE["domain"]+"/#school"},"inLanguage":"en-CA",
-            "offers":[{"@type":"Offer","category":"Trial","price":"20.00","priceCurrency":"CAD","description":"One class. Plus HST.","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":False}},{"@type":"Offer","category":"Subscription","price":"150.00","priceCurrency":"CAD","description":"Monthly. Plus HST.","priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False}}],
+            "offers":[{"@type":"Offer","category":"Trial","price":"20.00","priceCurrency":"CAD","description":"One class. HST included.","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":True}},{"@type":"Offer","category":"Subscription","price":"150.00","priceCurrency":"CAD","description":"Monthly. Plus HST.","priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False}}],
             "hasCourseInstance":[
               {"@type":"CourseInstance","courseMode":"onsite","instructor":{"@id":SITE["domain"]+"/#teacher"},"courseSchedule":sched,"location":{"@type":"Place","name":"Toronto Qigong","address":{"@type":"PostalAddress","streetAddress":SITE["street"],"addressLocality":SITE["city"],"addressRegion":SITE["region"],"addressCountry":SITE["country"]}}},
               {"@type":"CourseInstance","courseMode":"online","instructor":{"@id":SITE["domain"]+"/#teacher"},"courseSchedule":sched,"location":{"@type":"VirtualLocation","url":SITE["domain"]+"/online-qigong-class.html"}}]}
@@ -145,7 +145,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <dt>When</dt><dd>Saturdays, 10 to 11 am</dd>
 <dt>Where</dt><dd>255 Broadview Ave, ground floor</dd>
 <dt>Online</dt><dd>Live, from anywhere</dd>
-<dt>Trial</dt><dd>$20 + HST</dd>
+<dt>Trial</dt><dd>$20, tax included</dd>
 <dt>Monthly</dt><dd>$150 + HST</dd>
 </dl>
 <a class="btn" href="{SITE['trial_url']}">Book the $20 trial</a>
