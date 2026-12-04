@@ -33,7 +33,7 @@ def business_schema():
     if SITE["postal"]: a["postalCode"] = SITE["postal"]
     s = {"@type":["LocalBusiness","EducationalOrganization"],"@id":SITE["domain"]+"/#school",
          "name":SITE["name"],"url":SITE["domain"]+"/","telephone":SITE["phone_e164"],"email":SITE["email"],
-         "address":a,"areaServed":["Toronto","Riverdale","Leslieville","East York","Canada"],"availableChannel":{"@type":"ServiceChannel","name":"Live online classes","serviceUrl":"https://torontoqigong.ca/online-qigong-class.html"},
+         "address":a,"areaServed":["Toronto","Riverdale","Leslieville","East York","Canada"],
          "knowsAbout":["Qigong","Neigong","Baduanjin (Eight Pieces of Brocade)","Fragrant Qigong (Xianggong)","Yijinjing (Sinew Changing Classic)","Huangdi Yinfu Jing"],
          "parentOrganization":{"@type":"Organization","name":SITE["operator"],"url":"https://wujixuan.ca/"},
          "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"11:00"}],
@@ -58,15 +58,15 @@ def teacher_schema():
 
 def webpage_schema(url, title, desc):
     return {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"en-CA",
-            "isPartOf":{"@id":SITE["domain"]+"/#website"},"about":{"@id":SITE["domain"]+"/#school"},"dateModified":TODAY}
+            "isPartOf":{"@id":SITE["domain"]+"/#website"},"about":{"@id":SITE["domain"]+"/#school"}}
 
 def website_schema():
     return {"@type":"WebSite","@id":SITE["domain"]+"/#website","url":SITE["domain"]+"/","name":SITE["name"],"inLanguage":"en-CA","publisher":{"@id":SITE["domain"]+"/#school"}}
 
 def course_schema():
     sched={"@type":"Schedule","repeatFrequency":"P1W","byDay":"https://schema.org/Saturday","startTime":"10:00","endTime":"11:00","duration":"PT1H","scheduleTimezone":"America/Toronto"}
-    return {"@type":"Course","@id":SITE["domain"]+"/#saturday-class","name":"Saturday Neigong Class","description":"A one-hour neigong class taught through qigong forms. Three to five movements per class, with coaching on the energetics of each.","provider":{"@id":SITE["domain"]+"/#school"},"instructor":{"@id":SITE["domain"]+"/#teacher"},"inLanguage":"en",
-            "offers":[{"@type":"Offer","category":"Trial","price":"20.00","priceCurrency":"CAD"},{"@type":"Offer","category":"Subscription","price":"150.00","priceCurrency":"CAD"}],
+    return {"@type":"Course","@id":SITE["domain"]+"/#saturday-class","name":"Saturday Neigong Class","description":"A one-hour neigong class taught through qigong forms. Three to five movements per class, with coaching on the energetics of each.","provider":{"@id":SITE["domain"]+"/#school"},"instructor":{"@id":SITE["domain"]+"/#teacher"},"inLanguage":"en-CA",
+            "offers":[{"@type":"Offer","category":"Trial","price":"20.00","priceCurrency":"CAD","description":"One class. Plus HST.","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":False}},{"@type":"Offer","category":"Subscription","price":"150.00","priceCurrency":"CAD","description":"Monthly. Plus HST.","priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False}}],
             "hasCourseInstance":[
               {"@type":"CourseInstance","courseMode":"onsite","courseSchedule":sched,"location":{"@type":"Place","name":"Toronto Qigong","address":{"@type":"PostalAddress","streetAddress":SITE["street"],"addressLocality":SITE["city"],"addressRegion":SITE["region"],"addressCountry":SITE["country"]}}},
               {"@type":"CourseInstance","courseMode":"online","courseSchedule":sched,"location":{"@type":"VirtualLocation","url":SITE["domain"]+"/online-qigong-class.html"}}]}
@@ -87,7 +87,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
             {"@type":"ListItem","position":2,"name":h1,"item":url}]})
     if slug != "404.html":
         graph.append(webpage_schema(url, title, desc))
-    if slug == "index.html": graph.append(website_schema())
+        graph.append(website_schema())
     if slug in ('index.html','neigong-class.html','online-qigong-class.html'): graph.extend([course_schema(), teacher_schema()])
     if faqs: graph.append(faq_schema(faqs))
     if extra_schema: graph.extend(extra_schema)
