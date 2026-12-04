@@ -100,7 +100,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
     faqblock = f'<h2>Questions people ask</h2>\n{faq_html(faqs)}' if faqs else ""
     tel = SITE['phone_e164']; ph = SITE['phone']
     return f"""<!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -109,6 +109,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 {canon}
 {robots}
 <meta name="theme-color" content="#BD1D21">
+<script>document.documentElement.className="js"</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -127,13 +128,15 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <a class="skip" href="#main">Skip to content</a>
 <header class="masthead"><div class="in">
 <a class="wordmark" href="/">Toronto Qigong<span class="zh" lang="zh-Hant">內功</span></a>
-<nav aria-label="Main">{navhtml}</nav>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>
+<nav id="mainnav" aria-label="Main">{navhtml}</nav>
 </div></header>
 <main id="main" class="page">
 <div class="lead">
 {crumb}
 <h1>{h1}</h1>
 <p class="lede">{lede}</p>
+<p class="hero-cta"><a class="btn" href="{SITE['trial_url']}">Book the $20 trial</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>
 </div>
 <article>
 {body}
@@ -153,6 +156,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <p class="note">Private lessons Tuesday to Sunday by appointment. Closed Mondays.</p>
 <p class="note" id="localtime" hidden></p>
 <script src="/assets/localtime.js" defer></script>
+<script src="/assets/menu.js" defer></script>
 </aside>
 </main>
 <section class="close" aria-label="Book"><div class="in">

@@ -1,5 +1,5 @@
 YIN_SOURCE = """<figure class="source">
-<span class="zh" lang="zh-Hant">天地，萬物之盜；萬物，人之盜；人，萬物之盜。三盜既宜，三才既安。</span>
+<span class="zh" lang="zh-Hant">天地，萬物之盜；<br>萬物，人之盜；<br>人，萬物之盜。<br>三盜既宜，三才既安。</span>
 <span class="py">Tiāndì, wànwù zhī dào; wànwù, rén zhī dào; rén, wànwù zhī dào. Sān dào jì yí, sān cái jì ān.</span>
 <p>Heaven and earth rob the ten thousand things. The ten thousand things rob people. People rob the ten thousand things. When the three robberies are in proper measure, the three powers are at peace.</p>
 <figcaption class="cite">Huangdi Yinfu Jing 黃帝陰符經 (Yellow Emperor's Scripture of the Hidden Talisman), middle section, received text. English gloss by Toronto Qigong. 盜 dào means to rob or steal.</figcaption>
@@ -32,12 +32,23 @@ INDEX_BODY = f"""
 <p>We read the passage as a practical instruction about keeping that exchange in proper measure, and the training is built around it. <a href="/what-is-neigong.html">More on neigong and the texts we teach from.</a></p>
 
 <h2>Ways to train</h2>
+<div class="ways">
+<section class="way">
 <h3><a href="/neigong-class.html">Saturday neigong class</a></h3>
-<p>One hour, Saturdays at 10 am, in person at 255 Broadview or live online. Start with a $20 trial.</p>
-<h3><a href="/private-qigong-lessons.html">Private qigong and neigong lessons</a></h3>
-<p>One-to-one coaching, Tuesday to Sunday by appointment, in person or online. Built around the state you want to train.</p>
-<h3><a href="/online-qigong-class.html">Online qigong class</a></h3>
-<p>The Saturday class is streamed live. Online students get the same coaching in real time.</p>
+<p class="way-meta">Saturdays, 10 to 11 am<br>Trial $20 + HST</p>
+<p>One hour, in person at 255 Broadview or live online.</p>
+</section>
+<section class="way">
+<h3><a href="/private-qigong-lessons.html">Private lessons</a></h3>
+<p class="way-meta">Tuesday to Sunday<br>By appointment</p>
+<p>One-to-one coaching, in person or online, built around the state you want to train.</p>
+</section>
+<section class="way">
+<h3><a href="/online-qigong-class.html">Online class</a></h3>
+<p class="way-meta">Saturdays, 10 am Eastern<br>Live, from anywhere</p>
+<p>The Saturday class streamed live, with the same coaching in real time.</p>
+</section>
+</div>
 
 <h2>Forms we practise</h2>
 <p>Classes draw on four classical sets: 八段錦 Eight Pieces of Brocade, 香功 Fragrant Qigong, 易筋經 the Sinew Changing Classic, and the Five Yin Organ Exercise. <a href="/qigong-forms.html">More on the forms.</a></p>
