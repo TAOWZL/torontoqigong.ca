@@ -8,7 +8,7 @@ YIN_SOURCE = """<figure class="source">
 INDEX_FAQ = [
  ("Where is Toronto Qigong?", "255 Broadview Ave, ground floor, Toronto. Use the commercial door. The door beside it is residential."),
  ("When is the group class?", "Saturdays from 10 to 11 am. It runs in person at 255 Broadview and live online at the same time."),
- ("How much does it cost?", "A trial class is $20 plus HST. Ongoing students pay $150 plus HST per month."),
+ ("How much does it cost?", "A trial class is $20, tax included. Ongoing students join the Silver membership at $150 plus HST per month."),
  ("What level is the class?", "Each class covers three to five movements, and the coaching is given to each person at their own level."),
  ("Is this qigong or neigong?", "Both words apply. We teach neigong, the internal side of practice, and we teach it through qigong forms."),
  ("How do I pay?", "By card online when you book, or by e-transfer or in person at the school."),
@@ -35,7 +35,7 @@ INDEX_BODY = f"""
 <div class="ways">
 <section class="way">
 <h3><a href="/neigong-class.html">Saturday neigong class</a></h3>
-<p class="way-meta">Saturdays, 10 to 11 am<br>Trial $20 + HST</p>
+<p class="way-meta">Saturdays, 10 to 11 am<br>Trial $20, tax included</p>
 <p>One hour, in person at 255 Broadview or live online.</p>
 </section>
 <section class="way">
@@ -54,7 +54,7 @@ INDEX_BODY = f"""
 <p>Classes draw on four classical sets: 八段錦 Eight Pieces of Brocade, 香功 Fragrant Qigong, 易筋經 the Sinew Changing Classic, and the Five Yin Organ Exercise. <a href="/qigong-forms.html">More on the forms.</a></p>
 
 <h2>What it costs</h2>
-<p>The trial class is $20 plus HST. After that, the monthly subscription is $150 plus HST. It covers the Saturday class every week, the other group classes on the schedule, and one extra session each month: either a one-hour Reiki session or a 30-minute divination coaching session. Unused sessions do not roll over. <a href="/qigong-class-cost.html">Full pricing.</a></p>
+<p>The trial class is $20, tax included. After that, the Silver membership is $150 plus HST a month. It covers the Saturday neigong class every week, Saturday Reiki from 11 am to 1 pm, one private one-hour Reiki session (in person or by distance) or a 30-minute divination coaching session each month, and every Queen City Curio class and event, at Wuji Xuan Life Wellness and Queen City Curio in the same building. Unused sessions do not roll over. <a href="/qigong-class-cost.html">Full pricing.</a></p>
 
 <h2>Who teaches</h2>
 <p>Classes are taught by Zachary Lui, Registered Acupuncturist (CTCMPAO), qigong teacher and Wellness Officer of Wuji Xuan Life Wellness. He teaches at several Ontario Chinese medicine colleges.</p>
@@ -65,8 +65,8 @@ INDEX_BODY = f"""
 
 CLASS_FAQ = [
  ("What should I wear?", "Clothes you can move and stand in for an hour."),
- ("Can I drop in after the trial?", "Ongoing training is the monthly subscription at $150 plus HST. The trial is the single-class option."),
- ("What if I miss a Saturday?", "Come the next one. The subscription is monthly and missed classes do not carry into the next month."),
+ ("Can I drop in after the trial?", "Ongoing training is the Silver membership at $150 plus HST a month. The trial is the single-class option."),
+ ("What if I miss a Saturday?", "Come the next one. The membership is monthly and missed classes do not carry into the next month."),
  ("How fast are the movements?", "Slow, and done standing. Most of the class is attention and coaching."),
  ("Can I come in person some weeks and online others?", "Yes. It is the same class at the same time, so you choose each week."),
 ]
@@ -85,7 +85,7 @@ CLASS_BODY = """
 <p>If you are looking for a long flowing set done mainly as exercise, a tai chi class may suit you better. This class spends its time on what each movement does to your state.</p>
 
 <h2>Booking the trial</h2>
-<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial online</a> (plus HST, paid by card). The confirmation page gives the address and the Zoom link. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
+<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial online</a> (tax included, paid by card). The confirmation page gives the address and the Zoom link. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
 <p>Keep reading: <a href="/what-is-neigong.html">what neigong is and how we teach it</a>, <a href="/online-qigong-class.html">joining the Saturday class online</a>, and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
@@ -110,13 +110,13 @@ PRIVATE_BODY = """
 <p><strong>Practise it.</strong> You leave with a short practice to repeat between lessons.</p>
 
 <h2>Rates and booking</h2>
-<p>Text or call 416-595-5525 to book. Private sessions are paid at booking and can be rescheduled whenever you need. Monthly subscribers already get one extra session each month, either a one-hour Reiki session or a 30-minute divination coaching session, as part of the $150 plus HST subscription.</p>
+<p>Text or call 416-595-5525 to book. Private sessions are paid at booking and can be rescheduled whenever you need. Silver members already get one private session each month, either a one-hour Reiki session or a 30-minute divination coaching session, as part of the $150 plus HST membership.</p>
 <p>Keep reading: <a href="/online-qigong-class.html">private lessons online</a> and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
 ONLINE_FAQ = [
  ("What do I need for the online class?", "A device that can join a live class, a stable connection, and enough floor space to stand and step."),
- ("Does the online class cost the same?", "Yes. Trial $20 plus HST, then $150 plus HST per month."),
+ ("Does the online class cost the same?", "Yes. Trial $20, tax included, then the Silver membership at $150 plus HST a month."),
  ("What time zone is the class in?", "Toronto time, Eastern. Saturdays from 10 to 11 am."),
 ]
 
@@ -134,31 +134,32 @@ ONLINE_BODY = """
 <p>One-to-one lessons are also available online, Tuesday to Sunday by appointment. They use the same five-senses method as in person. <a href="/private-qigong-lessons.html">How private lessons work.</a></p>
 
 <h2>Booking</h2>
-<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial online</a> by card from anywhere. The Zoom link is on the confirmation page. To stay on, <a href="https://buy.stripe.com/7sY7sK0YueoP9zo1eh3Nm0F">start the monthly subscription</a>.</p>
+<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial online</a> by card from anywhere. The Zoom link is on the confirmation page. To stay on, <a href="https://buy.stripe.com/9B600i36C6Wn26Wf573Nm0j">join the Silver membership</a>.</p>
 <p>Keep reading: <a href="/neigong-class.html">what happens in the Saturday neigong class</a> and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
 COST_FAQ = [
- ("Is HST included?", "No. All prices are plus HST."),
- ("How do I cancel or update my card?", "Use the <a href=\"https://billing.stripe.com/p/login/eVqbJ0ePkfsTfXMaOR3Nm00\">subscription portal</a> with the email you paid with. Cancelling stops the next charge, and your classes run to the end of the month you paid for."),
+ ("Is HST included?", "The $20 trial includes tax. The Silver membership is $150 plus HST."),
+ ("How do I cancel or update my card?", "Use the <a href=\"https://billing.stripe.com/p/login/eVqbJ0ePkfsTfXMaOR3Nm00\">membership portal</a> with the email you paid with. Cancelling stops the next charge, and your classes run to the end of the month you paid for."),
  ("Do unused sessions roll over?", "No. The Saturday classes and the included monthly session are for that month."),
  ("How do I pay?", "By card online, or by e-transfer or in person at 255 Broadview Ave."),
- ("What is divination coaching?", "A 30-minute one-to-one session using tarot or mahjong. Subscribers can choose it instead of the Reiki session each month."),
+ ("What is divination coaching?", "A 30-minute one-to-one session using tarot or mahjong. Silver members can choose it instead of the private Reiki session each month."),
 ]
 
 COST_BODY = """
-<p>Two prices cover the group program. Both are plus HST.</p>
+<p>Two prices cover the group program.</p>
 
-<div class="price"><h3>Trial class</h3><div class="amt">$20 <small>+ HST</small></div>
+<div class="price"><h3>Trial class</h3><div class="amt">$20 <small>tax included</small></div>
 <div><p>One Saturday neigong class, in person or online. The way to find out if the method suits you before committing to a month.</p><p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the trial</a></p></div></div>
 
-<div class="price"><h3>Monthly neigong subscription</h3><div class="amt">$150 <small>+ HST / mo</small></div>
+<div class="price"><h3>Silver membership</h3><div class="amt">$150 <small>+ HST / mo</small></div>
 <div><ul>
 <li>The Saturday class every week, in person or online</li>
-<li>The other group classes on the school schedule</li>
-<li>One included session each month: a one-hour Reiki session or a 30-minute divination coaching session</li>
+<li>Saturday Reiki, 11 am to 1 pm, at Wuji Xuan Life Wellness</li>
+<li>One private session each month: a one-hour Reiki session (in person or by distance) or a 30-minute divination coaching session</li>
+<li>Every Queen City Curio class and event, in the same building</li>
 </ul>
-<p>Unused classes and sessions do not roll over into the next month.</p><p><a href="https://buy.stripe.com/7sY7sK0YueoP9zo1eh3Nm0F">Start the monthly subscription</a></p></div></div>
+<p>Unused classes and sessions do not roll over into the next month.</p><p><a href="https://buy.stripe.com/9B600i36C6Wn26Wf573Nm0j">Join the Silver membership</a></p></div></div>
 
 
 <h2>Private lessons</h2>
@@ -230,7 +231,7 @@ FORMS_FAQ = [
 
 PAGES = [
  dict(slug="index.html",
-      cta_h="Try one Saturday", cta_p="The trial is $20 plus HST, at 255 Broadview or online. Text or call 416-595-5525 with your name and whether you will come in person or join online.",
+      cta_h="Try one Saturday", cta_p="The trial is $20, tax included, at 255 Broadview or online. Text or call 416-595-5525 with your name and whether you will come in person or join online.",
       title="Toronto Qigong | Neigong Classes in Riverdale and Online",
       desc="Neigong and qigong classes in Toronto and live online. Saturday 10 to 11 am at 255 Broadview Ave or from anywhere. Private lessons in person or online.",
       h1="Qigong and neigong classes in Toronto and online",
@@ -239,7 +240,7 @@ PAGES = [
  dict(slug="neigong-class.html",
       cta_h="Book this Saturday", cta_p="Text 416-595-5525 with your name and in person or online. Class starts at 10 am.",
       title="Saturday Neigong Class in Toronto | Toronto Qigong",
-      desc="Saturday neigong class, 10 to 11 am, at 255 Broadview Ave, Toronto, and online. 3 to 5 coached qigong movements per class. Trial $20 + HST.",
+      desc="Saturday neigong class, 10 to 11 am, at 255 Broadview Ave, Toronto, and online. 3 to 5 coached qigong movements per class. Trial $20, tax included.",
       h1="Saturday neigong class",
       lede="Saturdays from 10 to 11 am at 255 Broadview Ave and live online. Three to five qigong movements per class, coached from the inside.",
       body=CLASS_BODY, faqs=CLASS_FAQ),
@@ -251,18 +252,18 @@ PAGES = [
       lede="One-to-one coaching at 255 Broadview Ave or online, Tuesday to Sunday. Built around the state you want to train.",
       body=PRIVATE_BODY, faqs=PRIVATE_FAQ),
  dict(slug="online-qigong-class.html",
-      cta_h="Join online this Saturday", cta_p="Text 416-595-5525 and say you are joining online. The trial is $20 plus HST.",
+      cta_h="Join online this Saturday", cta_p="Text 416-595-5525 and say you are joining online. The trial is $20, tax included.",
       title="Online Qigong and Neigong Classes, Live | Toronto Qigong",
-      desc="Live online neigong and qigong classes taught from Toronto: the Saturday group class at 10 am Eastern and one-to-one private lessons. Trial $20 + HST.",
+      desc="Live online neigong and qigong classes taught from Toronto: the Saturday group class at 10 am Eastern and one-to-one private lessons. Trial $20, tax included.",
       h1="Online qigong and neigong classes",
       lede="The Saturday class streams live from Toronto, coached in real time, Saturdays 10 to 11 am Eastern.",
       body=ONLINE_BODY, faqs=ONLINE_FAQ),
  dict(slug="qigong-class-cost.html",
-      cta_h="Start with the trial", cta_p="$20 plus HST for one Saturday class. Text or call 416-595-5525 to book.",
+      cta_h="Start with the trial", cta_p="$20, tax included, for one Saturday class. Text or call 416-595-5525 to book.",
       title="Qigong Class Cost in Toronto | Toronto Qigong Prices",
-      desc="Toronto Qigong prices: trial class $20 + HST, monthly neigong subscription $150 + HST with an included Reiki or divination session.",
+      desc="Toronto Qigong prices: trial class $20 tax included. Silver membership $150 + HST a month with Saturday Reiki, a private session and Queen City Curio classes.",
       h1="What qigong classes cost",
-      lede="Trial class $20 plus HST. Monthly subscription $150 plus HST, with one included one-to-one session each month.",
+      lede="Trial class $20, tax included. Silver membership $150 plus HST a month, with Saturday Reiki, one private session and every Queen City Curio class.",
       body=COST_BODY, faqs=COST_FAQ),
  dict(slug="what-is-neigong.html",
       cta_h="Try the method in class", cta_p="The Saturday class teaches the three steps above. Text or call 416-595-5525 to book a $20 trial.",
