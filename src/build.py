@@ -101,6 +101,13 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
     crumb = f'<p class="crumbs"><a href="/">Toronto Qigong</a> / {h1}</p>' if (crumbs and slug not in ("index.html","404.html")) else ""
     faqblock = f'<h2>Questions people ask</h2>\n{faq_html(faqs)}' if faqs else ""
     tel = SITE['phone_e164']; ph = SITE['phone']
+    trial = SITE['trial_url']
+    if slug == "online-qigong-class.html":
+        side_btn = f'<a class="btn" href="sms:{tel}">Text to book a private lesson</a>\n<a class="alt" href="{trial}">In-person trial, $20</a>'
+        close_btn = f'<a class="btn" href="sms:{tel}">Text to book a private lesson</a>'
+    else:
+        side_btn = f'<a class="btn" href="{trial}">Book the $20 in-person trial</a>\n<a class="alt" href="sms:{tel}">or text {ph}</a>'
+        close_btn = f'<a class="btn" href="{trial}">Book the $20 in-person trial</a>'
     return f"""<!doctype html>
 <html lang="en-CA" class="no-js">
 <head>
@@ -153,8 +160,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <dt>Drop-in</dt><dd>$30 + HST</dd>
 <dt>Silver</dt><dd>$150 + HST a month</dd>
 </dl>
-<a class="btn" href="{SITE['trial_url']}">Book the $20 in-person trial</a>
-<a class="alt" href="sms:{tel}">or text {ph}</a>
+{side_btn}
 <p class="note">Private lessons Tuesday to Sunday by appointment. Closed Mondays.</p>
 <p class="note" id="localtime" hidden></p>
 <script src="/assets/localtime.js" defer></script>
@@ -163,7 +169,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 </main>
 <section class="close" aria-label="Book"><div class="in">
 <div><h2>{cta_h}</h2><p>{cta_p}</p></div>
-<a class="btn" href="{SITE['trial_url']}">Book the $20 in-person trial</a>
+{close_btn}
 </div></section>
 <footer>
 <p><b>{SITE['name']}</b><br>{addr_line()}<br>Use the commercial door.</p>
