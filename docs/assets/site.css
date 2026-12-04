@@ -144,3 +144,11 @@ details[open] > summary::after{content:"\2212"}
   dl.facts dt{padding-top:var(--space-xs)}
 }
 @media (prefers-reduced-motion:reduce){*{transition-duration:1ms!important}.btn:active{transform:none}}
+/* Photos */
+.photo{margin:0 0 var(--space-xl)}
+.photo img{display:block;width:100%;height:auto;border-radius:var(--radius-sm)}
+.photo figcaption{font-size:var(--text-sm);color:var(--color-ink-2);margin-top:var(--space-xs)}
+.teacher{display:grid;grid-template-columns:140px minmax(0,1fr);gap:var(--space-lg);align-items:center}
+.teacher img{display:block;width:140px;height:140px;border-radius:50%;object-fit:cover}
+.teacher p{margin:0}
+@media (max-width:480px){.teacher{grid-template-columns:minmax(0,1fr)}.teacher img{width:120px;height:120px}}

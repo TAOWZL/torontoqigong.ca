@@ -15,7 +15,11 @@ INDEX_FAQ = [
 ]
 
 INDEX_BODY = f"""
-
+<figure class="photo">
+<picture><source type="image/webp" srcset="/assets/img/fragrant-qigong-720.webp 720w, /assets/img/fragrant-qigong-1080.webp 1080w" sizes="(max-width: 900px) 100vw, 700px">
+<img src="/assets/img/fragrant-qigong-1080.jpg" srcset="/assets/img/fragrant-qigong-720.jpg 720w, /assets/img/fragrant-qigong-1080.jpg 1080w" sizes="(max-width: 900px) 100vw, 700px" width="1080" height="810" alt="Zachary Lui in a red robe, arms open, demonstrating a Fragrant Qigong movement in front of a carved wooden cabinet at 255 Broadview Ave" fetchpriority="high"></picture>
+<figcaption>Fragrant Qigong (香功), taught at 255 Broadview Ave.</figcaption>
+</figure>
 <p>Toronto Qigong is a neigong school on Broadview Avenue in Riverdale. We teach people how to build an internal state through movement and how to return to it. The group meets Saturday mornings, and private lessons run through the rest of the week for people who want closer coaching.</p>
 
 <h2>What happens in a class</h2>
@@ -57,7 +61,8 @@ INDEX_BODY = f"""
 <p>The trial class is $20, tax included. After that, a drop-in class is $30 plus HST, or the Silver membership is $150 plus HST a month. It covers the Saturday neigong class every week, Saturday Reiki from 11 am to 1 pm, one private one-hour Reiki session (in person or by distance) or a 30-minute divination coaching session each month, and every Queen City Curio class and event, at Wuji Xuan Life Wellness and Queen City Curio in the same building. Unused sessions do not roll over. <a href="/qigong-class-cost.html">Full pricing.</a></p>
 
 <h2>Who teaches</h2>
-<p>Classes are taught by Zachary Lui, Registered Acupuncturist (CTCMPAO), qigong teacher and Wellness Officer of Wuji Xuan Life Wellness. He teaches at several Ontario Chinese medicine colleges.</p>
+<div class="teacher"><picture><source type="image/webp" srcset="/assets/img/zachary-lui-240.webp 1x, /assets/img/zachary-lui-480.webp 2x"><img src="/assets/img/zachary-lui-240.jpg" srcset="/assets/img/zachary-lui-480.jpg 2x" width="240" height="240" alt="Zachary Lui, smiling, in a red changshan" loading="lazy"></picture>
+<p>Classes are taught by Zachary Lui, Registered Acupuncturist (CTCMPAO), qigong teacher and Wellness Officer of Wuji Xuan Life Wellness. He teaches at several Ontario Chinese medicine colleges.</p></div>
 
 <h2>Getting here</h2>
 <p>We are at 255 Broadview Ave, on the ground floor, in the same space as Wuji Xuan Life Wellness. Use the commercial door; the door next to it is a private residence. The school is closed Mondays.</p>
@@ -72,7 +77,11 @@ CLASS_FAQ = [
 ]
 
 CLASS_BODY = """
-
+<figure class="photo">
+<picture><source type="image/webp" srcset="/assets/img/fragrant-qigong-720.webp 720w, /assets/img/fragrant-qigong-1080.webp 1080w" sizes="(max-width: 900px) 100vw, 700px">
+<img src="/assets/img/fragrant-qigong-1080.jpg" srcset="/assets/img/fragrant-qigong-720.jpg 720w, /assets/img/fragrant-qigong-1080.jpg 1080w" sizes="(max-width: 900px) 100vw, 700px" width="1080" height="810" alt="Zachary Lui in a red robe, arms open, demonstrating a Fragrant Qigong movement in front of a carved wooden cabinet at 255 Broadview Ave" loading="lazy"></picture>
+<figcaption>Fragrant Qigong (香功), taught at 255 Broadview Ave.</figcaption>
+</figure>
 <p>The Saturday class is technically a neigong class. We use qigong forms as the vehicle and spend the hour on what happens inside them. It runs in person at our Broadview Avenue school and live online at the same time, with the same coaching for both rooms.</p>
 
 <h2>How the hour runs</h2>
