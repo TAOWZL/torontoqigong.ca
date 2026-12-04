@@ -79,7 +79,7 @@ def faq_html(faqs):
     return "\n".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in faqs)
 
 def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema=None, cta_h='Book a trial class', cta_p=None):
-    hero = ('<p class="hero-cta"><a class="btn" href="' + SITE['trial_url'] + '">Book the $20 trial</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>\n') if slug=="index.html" else ""
+    hero = ('<p class="hero-cta"><a class="btn" href="' + SITE['trial_url'] + '">Book the $20 in-person trial</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>\n') if slug=="index.html" else ""
     cta_p = cta_p or "Pay online by card and you are booked. Questions first? Text " + SITE['phone'] + "."
     url = SITE["domain"] + "/" + ("" if slug=="index.html" else slug)
     graph = [business_schema()]
@@ -153,7 +153,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <dt>Drop-in</dt><dd>$30 + HST</dd>
 <dt>Silver</dt><dd>$150 + HST a month</dd>
 </dl>
-<a class="btn" href="{SITE['trial_url']}">Book the $20 trial</a>
+<a class="btn" href="{SITE['trial_url']}">Book the $20 in-person trial</a>
 <a class="alt" href="sms:{tel}">or text {ph}</a>
 <p class="note">Private lessons Tuesday to Sunday by appointment. Closed Mondays.</p>
 <p class="note" id="localtime" hidden></p>
@@ -163,7 +163,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 </main>
 <section class="close" aria-label="Book"><div class="in">
 <div><h2>{cta_h}</h2><p>{cta_p}</p></div>
-<a class="btn" href="{SITE['trial_url']}">Book the $20 trial</a>
+<a class="btn" href="{SITE['trial_url']}">Book the $20 in-person trial</a>
 </div></section>
 <footer>
 <p><b>{SITE['name']}</b><br>{addr_line()}<br>Use the commercial door.</p>

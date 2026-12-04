@@ -35,8 +35,8 @@ INDEX_BODY = f"""
 <div class="ways">
 <section class="way">
 <h3><a href="/neigong-class.html">Saturday neigong class</a></h3>
-<p class="way-meta">Saturdays, 10 to 11 am<br>Trial $20, tax included</p>
-<p>One hour, in person at 255 Broadview or live online.</p>
+<p class="way-meta">Saturdays, 10 to 11 am<br>Trial $20 in person, tax included</p>
+<p>One hour. In person at 255 Broadview, or live online after your first two classes.</p>
 </section>
 <section class="way">
 <h3><a href="/private-qigong-lessons.html">Private lessons</a></h3>
@@ -153,11 +153,11 @@ COST_BODY = """
 <div><p>One Saturday neigong class in person at 255 Broadview Ave. New students take their first two classes in person; online-only students start with a one-hour private lesson instead.</p><p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the trial</a></p></div></div>
 
 <div class="price"><h3>Drop-in class</h3><div class="amt">$30 <small>+ HST</small></div>
-<div><p>One Saturday neigong class after your trial, in person or online, with no monthly commitment. Text or call 416-595-5525 to book; pay in person or by e-transfer.</p></div></div>
+<div><p>One Saturday neigong class after your first two classes, in person or online, with no monthly commitment. Text or call 416-595-5525 to book; pay in person or by e-transfer.</p></div></div>
 
 <div class="price"><h3>Silver membership</h3><div class="amt">$150 <small>+ HST / mo</small></div>
 <div><ul>
-<li>The Saturday class every week, in person or online</li>
+<li>The Saturday class every week, in person or online (new students start in person)</li>
 <li>Saturday Reiki, 11 am to 1 pm, at Wuji Xuan Life Wellness</li>
 <li>One private session each month: a one-hour Reiki session (in person or by distance) or a 30-minute divination coaching session</li>
 <li>Every Queen City Curio class and event, in the same building</li>
@@ -228,7 +228,7 @@ FORMS_BODY = '''
 
 FORMS_FAQ = [
  ("Which form will I learn first?", "Ask when you book. Each class works on three to five movements, and the coaching is given at each person's level."),
- ("Can I learn the forms online?", "Yes. The Saturday class runs live online at the same time as the room, and private lessons are available online too."),
+ ("Can I learn the forms online?", "Yes. Online students start with a one-hour private lesson online, then join the Saturday class live at the same time as the room."),
  ("Where are classes held?", "At 255 Broadview Ave, ground floor, in Riverdale, Toronto, and live online."),
 ]
 
@@ -236,7 +236,7 @@ PAGES = [
  dict(slug="index.html",
       cta_h="Try one Saturday", cta_p="The $20 trial is in person at 255 Broadview, tax included. Joining only online: start with a one-hour private lesson. Text or call 416-595-5525 with your name.",
       title="Toronto Qigong | Neigong Classes in Riverdale and Online",
-      desc="Neigong and qigong classes in Toronto and live online. Saturday 10 to 11 am at 255 Broadview Ave or from anywhere. Private lessons in person or online.",
+      desc="Neigong and qigong classes in Toronto and live online. Saturdays 10 to 11 am at 255 Broadview Ave, in person first, then online. Private lessons in person or online.",
       h1="Qigong and neigong classes in Toronto and online",
       lede="A Saturday neigong class at 255 Broadview Ave in Riverdale, in person and live online. Three to five movements per class, each one coached.",
       body=INDEX_BODY, faqs=INDEX_FAQ),
@@ -257,14 +257,14 @@ PAGES = [
  dict(slug="online-qigong-class.html",
       cta_h="Start online with a private lesson", cta_p="Text 416-595-5525 to book a one-hour private lesson online. After it, join the Saturday class live.",
       title="Online Qigong and Neigong Classes, Live | Toronto Qigong",
-      desc="Live online neigong and qigong classes taught from Toronto: the Saturday group class at 10 am Eastern and one-to-one private lessons. Start with one private lesson.",
+      desc="Live online neigong and qigong classes from Toronto: the Saturday group class at 10 am Eastern, after a one-hour private lesson online.",
       h1="Online qigong and neigong classes",
       lede="The Saturday class streams live from Toronto, coached in real time, Saturdays 10 to 11 am Eastern.",
       body=ONLINE_BODY, faqs=ONLINE_FAQ),
  dict(slug="qigong-class-cost.html",
       cta_h="Start with the trial", cta_p="$20, tax included, for one Saturday class. Text or call 416-595-5525 to book.",
       title="Qigong Class Cost in Toronto | Toronto Qigong Prices",
-      desc="Toronto Qigong prices: trial class $20 tax included, drop-in $30 + HST. Silver membership $150 + HST a month with Saturday Reiki, a private session and Queen City Curio classes.",
+      desc="Toronto Qigong prices: $20 in-person trial, tax included. Drop-in $30 + HST. Silver membership $150 + HST a month with Saturday Reiki and Queen City Curio classes.",
       h1="What qigong classes cost",
       lede="Trial class $20, tax included. Drop-in $30 plus HST. Silver membership $150 plus HST a month, with Saturday Reiki, one private session and every Queen City Curio class.",
       body=COST_BODY, faqs=COST_FAQ),
