@@ -39,7 +39,8 @@ def business_schema():
          "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"11:00"}],
          "description":"Neigong and qigong classes in Toronto at 255 Broadview Ave and live online. Saturday group class in person and online, private lessons in person or online through the week.",
          "makesOffer":[
-           {"@type":"Offer","name":"Trial class","price":"20.00","priceCurrency":"CAD","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":True},"description":"One Saturday neigong class. Tax included."},
+           {"@type":"Offer","name":"Trial class","price":"20.00","priceCurrency":"CAD","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":True},"description":"One Saturday neigong class in person. Tax included."},
+           {"@type":"Offer","name":"Drop-in class","price":"30.00","priceCurrency":"CAD","priceSpecification":{"@type":"PriceSpecification","price":"30.00","priceCurrency":"CAD","valueAddedTaxIncluded":False},"description":"One Saturday neigong class after the trial. Plus HST."},
            {"@type":"Offer","name":"Silver membership","price":"150.00","priceCurrency":"CAD",
             "priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False},
             "description":"Saturday neigong class every week, Saturday Reiki 11 am to 1 pm, one private one-hour Reiki session (in person or distance) or one 30-minute divination coaching session each month, and every Queen City Curio class and event. Plus HST."}]}
@@ -66,7 +67,7 @@ def website_schema():
 def course_schema():
     sched={"@type":"Schedule","repeatFrequency":"P1W","byDay":"https://schema.org/Saturday","startTime":"10:00","endTime":"11:00","duration":"PT1H","scheduleTimezone":"America/Toronto"}
     return {"@type":"Course","@id":SITE["domain"]+"/#saturday-class","name":"Saturday Neigong Class","description":"A one-hour neigong class taught through qigong forms. Three to five movements per class, with coaching on the energetics of each.","provider":{"@id":SITE["domain"]+"/#school"},"inLanguage":"en-CA",
-            "offers":[{"@type":"Offer","category":"Trial","price":"20.00","priceCurrency":"CAD","description":"One class. Tax included.","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":True}},{"@type":"Offer","category":"Silver membership","price":"150.00","priceCurrency":"CAD","description":"Monthly. Plus HST.","priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False}}],
+            "offers":[{"@type":"Offer","category":"Trial","price":"20.00","priceCurrency":"CAD","description":"One in-person class. Tax included.","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":True}},{"@type":"Offer","category":"Drop-in","price":"30.00","priceCurrency":"CAD","description":"One class. Plus HST.","priceSpecification":{"@type":"PriceSpecification","price":"30.00","priceCurrency":"CAD","valueAddedTaxIncluded":False}},{"@type":"Offer","category":"Silver membership","price":"150.00","priceCurrency":"CAD","description":"Monthly. Plus HST.","priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False}}],
             "hasCourseInstance":[
               {"@type":"CourseInstance","courseMode":"onsite","instructor":{"@id":SITE["domain"]+"/#teacher"},"courseSchedule":sched,"location":{"@type":"Place","name":"Toronto Qigong","address":{"@type":"PostalAddress","streetAddress":SITE["street"],"addressLocality":SITE["city"],"addressRegion":SITE["region"],"addressCountry":SITE["country"]}}},
               {"@type":"CourseInstance","courseMode":"online","instructor":{"@id":SITE["domain"]+"/#teacher"},"courseSchedule":sched,"location":{"@type":"VirtualLocation","url":SITE["domain"]+"/online-qigong-class.html"}}]}
@@ -78,7 +79,7 @@ def faq_html(faqs):
     return "\n".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in faqs)
 
 def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema=None, cta_h='Book a trial class', cta_p=None):
-    hero = ('<p class="hero-cta"><a class="btn" href="' + SITE['trial_url'] + '">Book the $20 trial</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>\n') if slug=="index.html" else ""
+    hero = ('<p class="hero-cta"><a class="btn" href="' + SITE['trial_url'] + '">Book the $20 in-person trial</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>\n') if slug=="index.html" else ""
     cta_p = cta_p or "Pay online by card and you are booked. Questions first? Text " + SITE['phone'] + "."
     url = SITE["domain"] + "/" + ("" if slug=="index.html" else slug)
     graph = [business_schema()]
@@ -100,6 +101,13 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
     crumb = f'<p class="crumbs"><a href="/">Toronto Qigong</a> / {h1}</p>' if (crumbs and slug not in ("index.html","404.html")) else ""
     faqblock = f'<h2>Questions people ask</h2>\n{faq_html(faqs)}' if faqs else ""
     tel = SITE['phone_e164']; ph = SITE['phone']
+    trial = SITE['trial_url']
+    if slug == "online-qigong-class.html":
+        side_btn = f'<a class="btn" href="sms:{tel}">Text to book a private lesson</a>\n<a class="alt" href="{trial}">In-person trial, $20</a>'
+        close_btn = f'<a class="btn" href="sms:{tel}">Text to book a private lesson</a>'
+    else:
+        side_btn = f'<a class="btn" href="{trial}">Book the $20 in-person trial</a>\n<a class="alt" href="sms:{tel}">or text {ph}</a>'
+        close_btn = f'<a class="btn" href="{trial}">Book the $20 in-person trial</a>'
     return f"""<!doctype html>
 <html lang="en-CA" class="no-js">
 <head>
@@ -150,12 +158,12 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <dl>
 <dt>When</dt><dd>Saturdays, 10 to 11 am</dd>
 <dt>Where</dt><dd>255 Broadview Ave, ground floor</dd>
-<dt>Online</dt><dd>Live, from anywhere</dd>
-<dt>Trial</dt><dd>$20, tax included</dd>
+<dt>Online</dt><dd>Live, after one private lesson</dd>
+<dt>Trial</dt><dd>$20 in person, tax included</dd>
+<dt>Drop-in</dt><dd>$30 + HST</dd>
 <dt>Silver</dt><dd>$150 + HST a month</dd>
 </dl>
-<a class="btn" href="{SITE['trial_url']}">Book the $20 trial</a>
-<a class="alt" href="sms:{tel}">or text {ph}</a>
+{side_btn}
 <p class="note">Private lessons Tuesday to Sunday by appointment. Closed Mondays.</p>
 <p class="note" id="localtime" hidden></p>
 <script src="/assets/localtime.js" defer></script>
@@ -164,7 +172,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 </main>
 <section class="close" aria-label="Book"><div class="in">
 <div><h2>{cta_h}</h2><p>{cta_p}</p></div>
-<a class="btn" href="{SITE['trial_url']}">Book the $20 trial</a>
+{close_btn}
 </div></section>
 <footer>
 <p><b>{SITE['name']}</b><br>{addr_line()}<br>Use the commercial door.</p>
