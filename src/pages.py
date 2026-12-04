@@ -20,7 +20,7 @@ INDEX_BODY = f"""
 <img src="/assets/img/fragrant-qigong-1080.jpg" srcset="/assets/img/fragrant-qigong-720.jpg 720w, /assets/img/fragrant-qigong-1080.jpg 1080w" sizes="(max-width: 900px) 100vw, 700px" width="1080" height="810" alt="Zachary Lui in a red robe, arms open, demonstrating a Fragrant Qigong movement in front of a carved wooden cabinet at 255 Broadview Ave" fetchpriority="high"></picture>
 <figcaption>Fragrant Qigong (香功), taught at 255 Broadview Ave.</figcaption>
 </figure>
-<p>Toronto Qigong is a neigong school on Broadview Avenue in Riverdale. We teach people how to build an internal state through movement and how to return to it. The group meets Saturday mornings, and private lessons run through the rest of the week for people who want closer coaching.</p>
+<p>Toronto Qigong is a neigong school on Broadview Avenue in Riverdale. Our philosophy: daily life drains your energy, and neigong is how you take it back. We teach people how to build an internal state through movement and how to call it up on demand. The group meets Saturday mornings, and private lessons run through the rest of the week for people who want closer coaching.</p>
 
 <h2>What happens in a class</h2>
 <p>A class covers three to five movements from a qigong form. Keeping the number small leaves time to coach the energetics of each movement: where the attention sits, what changes in the breath, what you feel in the hands and the spine, and how to call that state back later without the room, the music or the teacher.</p>
@@ -62,7 +62,7 @@ INDEX_BODY = f"""
 
 <h2>Who teaches</h2>
 <div class="teacher"><picture><source type="image/webp" srcset="/assets/img/zachary-lui-240.webp 1x, /assets/img/zachary-lui-480.webp 2x"><img src="/assets/img/zachary-lui-240.jpg" srcset="/assets/img/zachary-lui-480.jpg 2x" width="240" height="240" alt="Zachary Lui, smiling, in a red changshan" loading="lazy"></picture>
-<p>Classes are taught by Zachary Lui, Registered Acupuncturist (CTCMPAO), qigong teacher and Wellness Officer of Wuji Xuan Life Wellness. He teaches at several Ontario Chinese medicine colleges.</p></div>
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong, Wu and Daoist priest of the Maoshan Shangqing lineage, qigong teacher and Wellness Officer of Wuji Xuan Life Wellness. He teaches at several Ontario Chinese medicine colleges.</p></div>
 
 <h2>Getting here</h2>
 <p>We are at 255 Broadview Ave, on the ground floor, in the same space as Wuji Xuan Life Wellness. Use the commercial door; the door next to it is a private residence. The school is closed Mondays.</p>
@@ -90,7 +90,7 @@ CLASS_BODY = """
 <p><strong>Anchor and test.</strong> You run the movement as a trigger and check whether the state returns, adjusting one thing at a time.</p>
 
 <h2>Who the class suits</h2>
-<p>The pace is slow and coaching is given at each person's level. People who already practise a qigong form come for the energetics and the five-senses method.</p>
+<p>This class is training. It asks for attention and effort every week, and coaching is given at each person's level. People who already practise a qigong form come for the energetics and the five-senses method.</p>
 <p>If you are looking for a long flowing set done mainly as exercise, a tai chi class may suit you better. This class spends its time on what each movement does to your state.</p>
 
 <h2>Booking the trial</h2>
