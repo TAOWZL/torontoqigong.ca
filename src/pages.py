@@ -85,7 +85,7 @@ CLASS_BODY = """
 <p>If you are looking for a long flowing set done mainly as exercise, a tai chi class may suit you better. This class spends its time on what each movement does to your state.</p>
 
 <h2>Booking the trial</h2>
-<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial</a> (tax included, paid by card). Your trial and your second class are in person at 255 Broadview Ave; after that you can join online any week. If you can only join online, start with a one-hour private lesson online: text 416-595-5525. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
+<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial</a> (tax included, paid by card). The trial covers one class. Your second class, also in person at 255 Broadview Ave, is a $30 plus HST drop-in or part of the Silver membership; after that you can join online any week. If you can only join online, start with a one-hour private lesson online: text 416-595-5525. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
 <p>Keep reading: <a href="/what-is-neigong.html">what neigong is and how we teach it</a>, <a href="/online-qigong-class.html">joining the Saturday class online</a>, and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
@@ -150,10 +150,10 @@ COST_BODY = """
 <p>Three prices cover the group program.</p>
 
 <div class="price"><h3>Trial class</h3><div class="amt">$20 <small>tax included</small></div>
-<div><p>One Saturday neigong class in person at 255 Broadview Ave. New students take their first two classes in person; online-only students start with a one-hour private lesson instead.</p><p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the trial</a></p></div></div>
+<div><p>One Saturday neigong class in person at 255 Broadview Ave. The trial covers one class; after it, each class is a $30 + HST drop-in or part of the Silver membership. New students take their first two classes in person; online-only students start with a one-hour private lesson instead.</p><p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the trial</a></p></div></div>
 
 <div class="price"><h3>Drop-in class</h3><div class="amt">$30 <small>+ HST</small></div>
-<div><p>One Saturday neigong class after your first two classes, in person or online, with no monthly commitment. Text or call 416-595-5525 to book; pay in person or by e-transfer.</p></div></div>
+<div><p>One Saturday neigong class after your trial, in person (online once you have done two classes in person), with no monthly commitment. Text or call 416-595-5525 to book; pay in person or by e-transfer.</p></div></div>
 
 <div class="price"><h3>Silver membership</h3><div class="amt">$150 <small>+ HST / mo</small></div>
 <div><ul>
