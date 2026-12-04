@@ -79,7 +79,7 @@ ol.forms b{font-family:var(--font-display);font-weight:500;font-size:var(--text-
 /* FAQ */
 details{border-bottom:var(--rule-hair);padding:var(--space-md) 0}
 details:first-of-type{border-top:var(--rule-hair)}
-summary{cursor:pointer;font-weight:600;list-style-position:outside;padding:var(--space-2xs) 0;min-height:44px;box-sizing:border-box}
+summary{cursor:pointer;font-weight:600;font-size:var(--text-lg);line-height:1.35;list-style-position:outside;padding:var(--space-2xs) 0;min-height:44px;box-sizing:border-box}
 details p{margin:var(--space-sm) 0 0;color:var(--color-ink-2)}
 
 /* Closing band + footer */
