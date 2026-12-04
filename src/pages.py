@@ -75,6 +75,7 @@ CLASS_BODY = """
 
 <h2>Booking the trial</h2>
 <p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial online</a> (plus HST, paid by card). The confirmation page gives the address and the Zoom link. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
+<p>Keep reading: <a href="/what-is-neigong.html">what neigong is and how we teach it</a>, <a href="/online-qigong-class.html">joining the Saturday class online</a>, and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
 PRIVATE_FAQ = [
@@ -99,6 +100,7 @@ PRIVATE_BODY = """
 
 <h2>Rates and booking</h2>
 <p>Text or call 416-595-5525 to book. Private sessions are paid at booking and can be rescheduled whenever you need. Monthly subscribers already get one extra session each month, either a one-hour Reiki session or a 30-minute divination coaching session, as part of the $150 plus HST subscription.</p>
+<p>Keep reading: <a href="/online-qigong-class.html">private lessons online</a> and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
 ONLINE_FAQ = [
@@ -122,6 +124,7 @@ ONLINE_BODY = """
 
 <h2>Booking</h2>
 <p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial online</a> by card from anywhere. The Zoom link is on the confirmation page. To stay on, <a href="https://buy.stripe.com/7sY7sK0YueoP9zo1eh3Nm0F">start the monthly subscription</a>.</p>
+<p>Keep reading: <a href="/neigong-class.html">what happens in the Saturday neigong class</a> and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
 COST_FAQ = [
@@ -152,6 +155,7 @@ COST_BODY = """
 
 <h2>Paying</h2>
 <p>By card online through the booking links above, or by e-transfer or in person at the school.</p>
+<p>Keep reading: <a href="/neigong-class.html">the Saturday neigong class</a> and <a href="/online-qigong-class.html">online classes</a>.</p>
 """
 
 NEIGONG_FAQ = [
@@ -185,6 +189,7 @@ NEIGONG_BODY = f"""
 
 <h2>Scope of the training</h2>
 <p>The training is a practice of attention and state. Classes do not diagnose or treat any condition, and neigong is not a substitute for medical care.</p>
+<p>Keep reading: <a href="/neigong-class.html">the Saturday neigong class in Toronto</a> and <a href="/qigong-forms.html">the forms we practise</a>.</p>
 """
 
 FORMS_BODY = '''
@@ -203,6 +208,7 @@ FORMS_BODY = '''
 <h2>Why the forms are taught live</h2>
 <p>The shape of a movement can be copied from anywhere. The energetics come from coaching: what the attention does, what the breath does, and which state the movement anchors. Every form here is taught in class, in person or live online, with the teacher watching and adjusting.</p>
 <p>Classes are a practice of attention and state and are not medical advice. For any health concern, talk with your doctor.</p>
+<p>Keep reading: <a href="/neigong-class.html">the Saturday neigong class</a> and <a href="/online-qigong-class.html">practising the forms online</a>.</p>
 '''
 
 FORMS_FAQ = [
@@ -228,7 +234,7 @@ PAGES = [
       body=CLASS_BODY, faqs=CLASS_FAQ),
  dict(slug="private-qigong-lessons.html",
       cta_h="Ask about a private lesson", cta_p="Text or call 416-595-5525 with the days that suit you and the state you want to train.",
-      title="Private Qigong and Neigong Lessons, Toronto and Online | Toronto Qigong",
+      title="Private Qigong Lessons, Toronto and Online | Toronto Qigong",
       desc="One-to-one qigong and neigong lessons at 255 Broadview Ave, Toronto, or online. Tuesday to Sunday by appointment. Text 416-595-5525.",
       h1="Private qigong and neigong lessons",
       lede="One-to-one coaching at 255 Broadview Ave or online, Tuesday to Sunday. Built around the state you want to train.",
@@ -256,8 +262,8 @@ PAGES = [
       body=NEIGONG_BODY, faqs=NEIGONG_FAQ),
  dict(slug="qigong-forms.html",
       cta_h="Learn the forms in person", cta_p="The Saturday class coaches these movements live. Text or call 416-595-5525 to book a $20 trial.",
-      title="Qigong Forms: Baduanjin, Fragrant Qigong, Yijinjing | Toronto Qigong",
-      desc="The qigong forms taught at Toronto Qigong: Eight Pieces of Brocade, Fragrant Qigong, Sinew Changing Classic and the Five Yin Organ Exercise, live in Toronto and online.",
+      title="Qigong Forms: Baduanjin, Yijinjing and More | Toronto Qigong",
+      desc="Qigong forms taught live in Toronto and online: Eight Pieces of Brocade, Fragrant Qigong, Sinew Changing Classic and the Five Yin Organ Exercise.",
       h1="Qigong forms we practise",
       lede="Eight Pieces of Brocade, Fragrant Qigong, the Sinew Changing Classic and the Five Yin Organ Exercise, coached live in Toronto and online.",
       body=FORMS_BODY, faqs=FORMS_FAQ),
