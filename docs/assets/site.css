@@ -189,3 +189,5 @@ article h2{clear:both}
   .lineage ol{grid-template-columns:minmax(0,1fr);gap:var(--space-lg)}
   .lineage li:not(:last-child)::after{content:"\2193";right:auto;left:50%;top:auto;bottom:calc(-1 * var(--space-lg));transform:translateX(-50%)}
 }
+.lineage-2 ol{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:600px){.lineage-2 ol{grid-template-columns:minmax(0,1fr)}}
