@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the torontoqigong.ca static site into ../tq. Edit SITE and PAGES, rerun."""
-import json, os, datetime
+import json, os, datetime, hashlib
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs")
 TODAY = datetime.date.today().isoformat()
@@ -78,6 +78,9 @@ def faq_schema(faqs):
 def faq_html(faqs):
     return "\n".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in faqs)
 
+def _v(f):
+    return hashlib.md5(open(os.path.join(OUT,"assets",f),"rb").read()).hexdigest()[:8]
+
 def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema=None, cta_h='Book a trial class', cta_p=None):
     hero = ('<p class="statement">Your vitality is yours to reclaim. Nobody&rsquo;s permission&nbsp;required.</p>\n' if slug=="index.html" else "")
     hero_cta = ('<p class="hero-cta"><a class="btn" href="' + SITE['trial_url'] + '">Book your $20 first class</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>\n<p class="hero-note">Saturdays, 10 am. In person at 255 Broadview, live online. Space for five more students.</p>\n') if slug=="index.html" else ""
@@ -127,8 +130,8 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/newsreader-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/tokens.css">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/tokens.css?v={_v("tokens.css")}">
+<link rel="stylesheet" href="/assets/site.css?v={_v("site.css")}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
@@ -173,9 +176,9 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 {side_btn}
 <p class="note">Private lessons Tuesday to Sunday by appointment. Closed Mondays.</p>
 <p class="note" id="localtime" hidden></p>
-<script src="/assets/localtime.js" defer></script>
-<script src="/assets/menu.js" defer></script>
-<script src="/assets/mbar.js" defer></script>
+<script src="/assets/localtime.js?v={_v("localtime.js")}" defer></script>
+<script src="/assets/menu.js?v={_v("menu.js")}" defer></script>
+<script src="/assets/mbar.js?v={_v("mbar.js")}" defer></script>
 </aside>
 </main>
 <section class="close" aria-label="Book"><div class="in">
