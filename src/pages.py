@@ -21,7 +21,7 @@ INDEX_BODY = f"""
 
 <h2>The method</h2>
 <ol class="steps">
-<li><b>Produce the state.</b> Slow, coached movement until you notice a change.</li>
+<li><b>Produce the state</b>, meaning how you are in this moment. Slow, coached movement until you notice a change.</li>
 <li><b>Map it.</b> Name what you see, hear, feel, smell and taste in the state, so you know what you are looking for next time.</li>
 <li><b>Anchor it.</b> Pick one movement as the cue. Do it, check the state arrives, step out, and test again.</li>
 </ol>
@@ -98,7 +98,7 @@ CLASS_BODY = """
 <img src="/assets/img/fragrant-state-760.jpg" srcset="/assets/img/fragrant-state-480.jpg 480w, /assets/img/fragrant-state-760.jpg 760w" sizes="(max-width: 600px) 100vw, 320px" width="760" height="950" alt="Zachary Lui in a red robe, hands held low in front of the body in a Fragrant Qigong posture, at 255 Broadview Ave" loading="lazy"></picture>
 <figcaption>Fragrant Qigong (<span class="zh" lang="zh-Hant">香功</span>). Hands low, attention held.</figcaption>
 </figure>
-<p>The Saturday class is a neigong class. We use qigong forms as the vehicle and spend the hour on what happens inside them. It runs in person at our Broadview Avenue school and live online at the same time, with the same coaching for both rooms.</p>
+<p>The Saturday class is a neigong class. We use qigong forms as the way in and spend the hour on what happens inside them. It runs in person at our Broadview Avenue school and live online at the same time, with the same coaching for both rooms.</p>
 
 <h2>How the hour runs</h2>
 <ol class="steps">
@@ -208,7 +208,7 @@ NEIGONG_BODY = f"""
 <h2>Neigong as we teach it</h2>
 <p>We teach neigong in three steps.</p>
 <ol class="steps">
-<li><b>Produce the state.</b> Slow, coached movement until you notice a change.</li>
+<li><b>Produce the state</b>, meaning how you are in this moment. Slow, coached movement until you notice a change.</li>
 <li><b>Map the state.</b> Name it through the five senses. What do you see when you are in it, what do you hear, what do you feel and where, is there a smell or a taste. Each person's map is a little different, and the map is what makes the state findable again.</li>
 <li><b>Anchor the state.</b> The movement is trained as the trigger for the state. Students practise the pairing between classes so it can be used outside the room.</li>
 </ol>
@@ -269,12 +269,12 @@ PAGES = [
       title="Qigong and Neigong Classes in Toronto | Toronto Qigong",
       desc="Neigong and qigong classes in Toronto and live online. Saturdays 10 to 11 am at 255 Broadview Ave, in person first, then online. Private lessons too.",
       h1="Qigong and neigong classes in Toronto and online",
-      lede='Toronto Qigong teaches neigong through qigong forms at 255 Broadview Ave in Riverdale, Toronto, and live online, Saturdays 10 to 11 am. Your first class is $20, tax included, in person. Neigong (<span class="zh" lang="zh-Hant">內功</span>, nèigōng) means internal training. You do slow standing movements and pay attention to what changes inside you.',
+      lede='Toronto Qigong teaches neigong through qigong forms at 255 Broadview Ave in Riverdale, Toronto, and live online, Saturdays 10 to 11 am. Your first class is $20, tax included, in person. Neigong (<span class="zh" lang="zh-Hant">內功</span>, nèigōng) means internal skill. You do slow standing movements and pay attention to what changes inside you.',
       body=INDEX_BODY, faqs=INDEX_FAQ),
  dict(slug="neigong-class.html",
       cta_h="Book your first Saturday", cta_p="Pay $20 online by card, tax included. New students come in person for their first two classes. Class starts at 10 am.",
       title="Saturday Qigong and Neigong Class in Toronto | Toronto Qigong",
-      desc="Saturday neigong class, 10 to 11 am, at 255 Broadview Ave, Toronto, and online. 3 to 5 coached qigong movements per class. First class $20, tax included, in person.",
+      desc="Saturday neigong class, 10 to 11 am, 255 Broadview Ave, Toronto, and online. 3 to 5 coached qigong movements. First class $20, tax included, in person.",
       h1="Saturday neigong class",
       lede="Saturdays from 10 to 11 am at 255 Broadview Ave and live online. Three to five qigong movements per class, coached for what happens inside each one.",
       body=CLASS_BODY, faqs=CLASS_FAQ),
@@ -295,7 +295,7 @@ PAGES = [
  dict(slug="qigong-class-cost.html",
       cta_h="Start with your first class", cta_p="$20, tax included, for one Saturday class in person, paid online by card.",
       title="Qigong Class Cost in Toronto | Toronto Qigong Prices",
-      desc="Toronto Qigong prices: $20 first class in person, tax included. Drop-in $30 + HST. Silver $150 + HST a month with Saturday Reiki training and Queen City Curio classes.",
+      desc="Toronto Qigong prices: first class $20 in person, tax included. Drop-in $30 + HST. Silver $150 + HST a month, with Reiki training and Queen City Curio classes.",
       h1="What qigong classes cost",
       lede="First class $20, tax included. Drop-in $30 plus HST. The Silver membership, the monthly plan, is $150 plus HST a month, with Saturday Reiki training, one private session and Queen City Curio classes.",
       body=COST_BODY, faqs=COST_FAQ),

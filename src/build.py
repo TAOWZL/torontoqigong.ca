@@ -207,7 +207,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <div><h2>{cta_h}</h2><p>{cta_p}</p></div>
 {close_btn}
 </div></section>
-<div class="mbar" role="region" aria-label="Book"><a class="btn" href="{mbar_href}">{mbar_label}</a></div>
+<div class="mbar" role="region" aria-label="Quick booking"><a class="btn" href="{mbar_href}">{mbar_label}</a></div>
 <footer>
 <p><b>{SITE['name']}</b><br>{addr_line()}<br>Use the commercial door.<br><a href="{SITE['map_url']}">Open in Google Maps</a></p>
 <p><a href="tel:{tel}">{ph}</a><br><a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
