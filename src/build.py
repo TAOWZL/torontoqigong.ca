@@ -32,7 +32,7 @@ def business_schema():
          "addressRegion":SITE["region"],"addressCountry":SITE["country"]}
     if SITE["postal"]: a["postalCode"] = SITE["postal"]
     s = {"@type":["LocalBusiness","EducationalOrganization"],"@id":SITE["domain"]+"/#school",
-         "name":SITE["name"],"url":SITE["domain"]+"/","image":SITE["domain"]+"/assets/img/palm-hero-980.jpg","telephone":SITE["phone_e164"],"email":SITE["email"],
+         "name":SITE["name"],"url":SITE["domain"]+"/","image":SITE["domain"]+"/assets/img/zachary-lui-hero-980.jpg","telephone":SITE["phone_e164"],"email":SITE["email"],
          "address":a,"areaServed":["Toronto","Riverdale","Leslieville","East York","Canada"],
          "knowsAbout":["Qigong","Neigong","Baduanjin (Eight Pieces of Brocade)","Fragrant Qigong (Xianggong)","Yijinjing (Sinew Changing Classic)","Huangdi Yinfu Jing"],
          "parentOrganization":{"@type":"Organization","name":SITE["operator"],"url":"https://wujixuan.ca/"},
@@ -84,10 +84,10 @@ def _v(f):
 def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema=None, cta_h='Book a trial class', cta_p=None):
     hero = ('<p class="statement">Your vitality is yours to reclaim. Nobody&rsquo;s permission&nbsp;required.</p>\n' if slug=="index.html" else "")
     hero_cta = ('<p class="hero-cta"><a class="btn" href="' + SITE['trial_url'] + '">Book your $20 first class</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>\n<p class="hero-note">Saturdays, 10 am. In person at 255 Broadview, live online. Space for five more students.</p>\n') if slug=="index.html" else ""
-    hero_img = ('<figure class="hero-photo"><picture><source type="image/webp" srcset="/assets/img/palm-hero-720.webp 720w, /assets/img/palm-hero-980.webp 980w" sizes="(max-width: 900px) 100vw, 520px">'
-                '<img src="/assets/img/palm-hero-980.jpg" srcset="/assets/img/palm-hero-720.jpg 720w, /assets/img/palm-hero-980.jpg 980w" sizes="(max-width: 900px) 100vw, 520px" width="980" height="920" '
-                'alt="Zachary Lui in a red robe, looking straight at the camera, one palm pushed out toward the viewer in a Baduanjin movement, at 255 Broadview Ave" fetchpriority="high"></picture>'
-                '<figcaption>Eight Pieces of Brocade (八段錦).</figcaption></figure>\n') if slug=="index.html" else ""
+    hero_img = ('<figure class="hero-photo"><picture><source type="image/webp" srcset="/assets/img/zachary-lui-hero-720.webp 720w, /assets/img/zachary-lui-hero-980.webp 980w" sizes="(max-width: 900px) 100vw, 520px">'
+                '<img src="/assets/img/zachary-lui-hero-980.jpg" srcset="/assets/img/zachary-lui-hero-720.jpg 720w, /assets/img/zachary-lui-hero-980.jpg 980w" sizes="(max-width: 900px) 100vw, 520px" width="980" height="920" '
+                'alt="Zachary Lui, smiling, in a maroon changshan with knotted buttons" fetchpriority="high"></picture>'
+                '<figcaption>Zachary Lui, Master of Medical Qigong.</figcaption></figure>\n') if slug=="index.html" else ""
     cta_p = cta_p or "Pay online by card and you are booked. Questions first? Text " + SITE['phone'] + "."
     url = SITE["domain"] + "/" + ("" if slug=="index.html" else slug)
     graph = [business_schema()]
@@ -139,7 +139,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <meta property="og:image" content="{SITE['domain']}/assets/img/og-class.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Zachary Lui pushing one palm toward the camera, beside the words: Your vitality is yours to reclaim. Nobody's permission required.">
+<meta property="og:image:alt" content="Zachary Lui in a maroon changshan, beside the words: Your vitality is yours to reclaim. Nobody's permission required.">
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>
