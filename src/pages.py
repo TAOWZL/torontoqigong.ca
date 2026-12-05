@@ -68,21 +68,21 @@ INDEX_BODY = f"""
 
 <h2>Who teaches</h2>
 <div class="teacher"><picture><source type="image/webp" srcset="/assets/img/zachary-lui-240.webp 1x, /assets/img/zachary-lui-480.webp 2x"><img src="/assets/img/zachary-lui-240.jpg" srcset="/assets/img/zachary-lui-480.jpg 2x" width="240" height="240" alt="Zachary Lui, smiling, in a red changshan" loading="lazy"></picture>
-<p>Classes are taught by Zachary Lui, Master of Medical Qigong, trained by Robert Youngs of Medical Qigong Canada in the lineage of Jerry Alan Johnson. His Spiritual Master is Andrieh Vitimus. He is a Wu (巫) and Daoist priest by transmission in the Maoshan Shangqing lineage, and an instructor at multiple Chinese medicine colleges in Ontario.</p></div>
-<figure class="lineage" aria-label="Medical Qigong teaching lineage">
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson, trained directly under Robert Youngs, Director of IIMQ Canada. From Robert Youngs he also received the Mao Shan Shangqing (茅山上清) Daoist transmission. His master in spiritual work is his sifu (師父), Andrieh Vitimus. He is a Wu (巫), has practised qigong seriously since 2008, and teaches at multiple Chinese medicine colleges in Ontario.</p></div>
+<figure class="lineage" aria-label="Medical Qigong and Mao Shan Shangqing lineage">
 <ol>
-<li><b>Jerry Alan Johnson</b><span>Medical Qigong system</span></li>
-<li><b>Robert Youngs</b><span>Medical Qigong Canada</span></li>
+<li><b>Jerry Alan Johnson</b><span>Founder, IIMQ</span></li>
+<li><b>Robert Youngs</b><span>Director, IIMQ Canada</span></li>
 <li><b>Zachary Lui</b><span>Toronto Qigong</span></li>
 </ol>
-<figcaption>Medical Qigong lineage, Shifu to student.</figcaption>
+<figcaption>Medical Qigong and Mao Shan Shangqing (茅山上清) lineage, sifu (師父) to student.</figcaption>
 </figure>
 <figure class="lineage lineage-2" aria-label="Spiritual lineage">
 <ol>
-<li><b>Andrieh Vitimus</b><span>Spiritual Master</span></li>
+<li><b>Andrieh Vitimus</b><span>Sifu (師父), Results Over Image Institute</span></li>
 <li><b>Zachary Lui</b><span>Toronto Qigong</span></li>
 </ol>
-<figcaption>Spiritual lineage, Shifu to student.</figcaption>
+<figcaption>Spiritual lineage, sifu (師父) to student.</figcaption>
 </figure>
 
 <h2>Getting here</h2>

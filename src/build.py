@@ -54,8 +54,8 @@ def business_schema():
 def teacher_schema():
     return {"@type":"Person","@id":SITE["domain"]+"/#teacher","name":"Zachary Lui","image":SITE["domain"]+"/assets/img/zachary-lui-480.jpg","jobTitle":"Qigong and neigong teacher",
             "worksFor":{"@id":SITE["domain"]+"/#school"},"knowsAbout":["Qigong","Neigong"],
-            "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"certificate","name":"Master of Medical Qigong","recognizedBy":{"@type":"Organization","name":"Medical Qigong Canada"}},
-            "description":"Master of Medical Qigong, trained by Robert Youngs of Medical Qigong Canada in the lineage of Jerry Alan Johnson. Wu and Daoist priest by transmission, Maoshan Shangqing lineage."}
+            "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"certificate","name":"Master of Medical Qigong","recognizedBy":{"@type":"Organization","name":"International Institute of Medical Qigong"}},
+            "description":"Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson, trained directly under Robert Youngs, Director of IIMQ Canada. Mao Shan Shangqing Daoist transmission from Robert Youngs. Sifu: Andrieh Vitimus. Wu (巫)."}
 
 def webpage_schema(url, title, desc):
     return {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"en-CA",
