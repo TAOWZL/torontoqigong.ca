@@ -15,25 +15,31 @@ INDEX_FAQ = [
 ]
 
 INDEX_BODY = f"""
-<figure class="photo">
-<picture><source type="image/webp" srcset="/assets/img/fragrant-qigong-720.webp 720w, /assets/img/fragrant-qigong-1080.webp 1080w" sizes="(max-width: 900px) 100vw, 700px">
-<img src="/assets/img/fragrant-qigong-1080.jpg" srcset="/assets/img/fragrant-qigong-720.jpg 720w, /assets/img/fragrant-qigong-1080.jpg 1080w" sizes="(max-width: 900px) 100vw, 700px" width="1080" height="810" alt="Zachary Lui in a red robe, arms open, demonstrating a Fragrant Qigong movement in front of a carved wooden cabinet at 255 Broadview Ave" fetchpriority="high"></picture>
-<figcaption>Fragrant Qigong (香功), taught at 255 Broadview Ave.</figcaption>
+<h2>What the hour does</h2>
+<p>Saturday, 10 am. You take your place on the floor, and the first movement is slow enough that you can notice what it does to you, in your breath, in your hands, in your spine. The teacher asks what you see, hear and feel right now. You answer, you adjust one thing, and you run the movement again.</p>
+<p>By eleven you have three to five movements, each paired with a state you can practise calling back on Tuesday afternoon at your desk, with no room, no music and no teacher.</p>
+
+<h2>The method</h2>
+<ol class="steps">
+<li><b>Produce the state.</b> Slow, coached movement until something changes: steadier, quieter, sharper.</li>
+<li><b>Map it.</b> What you see, hear, feel, smell and taste while you are in it. Your map is yours, and it is what makes the state findable again.</li>
+<li><b>Anchor it.</b> The movement is trained as the trigger. You test it, step out, and test it again, and you practise the pairing through the week.</li>
+</ol>
+<figure class="photo photo-side">
+<picture><source type="image/webp" srcset="/assets/img/fragrant-state-480.webp 480w, /assets/img/fragrant-state-760.webp 760w" sizes="(max-width: 600px) 100vw, 320px">
+<img src="/assets/img/fragrant-state-760.jpg" srcset="/assets/img/fragrant-state-480.jpg 480w, /assets/img/fragrant-state-760.jpg 760w" sizes="(max-width: 600px) 100vw, 320px" width="760" height="950" alt="Zachary Lui in a red robe, hands held low in front of the body in a Fragrant Qigong posture, eyes level, at 255 Broadview Ave" loading="lazy"></picture>
+<figcaption>Fragrant Qigong (香功). Hands low, attention held.</figcaption>
 </figure>
-<p>Toronto Qigong is a neigong school on Broadview Avenue in Riverdale. Our philosophy: daily life drains your energy, and neigong is how you take it back. We teach people how to build an internal state through movement and how to call it up on demand. The group meets Saturday mornings, and private lessons run through the rest of the week for people who want closer coaching.</p>
+<p>We teach it in plain language, from Daoist philosophy and from what you notice in your own body. You do the work and you judge the results. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
 
-<h2>What happens in a class</h2>
-<p>A class covers three to five movements from a qigong form. Keeping the number small leaves time to coach the energetics of each movement: where the attention sits, what changes in the breath, what you feel in the hands and the spine, and how to call that state back later without the room, the music or the teacher.</p>
-<p>You stand, move, stop and check, then repeat the movement with one thing adjusted. The aim is a few movements you can practise on your own during the week.</p>
-
-<h2>How we teach neigong</h2>
-<p>We map a state across the five senses. When a movement produces a state worth keeping, such as calm or alertness, we look at what you see, hear, feel, smell and taste while you are in it. The movement is then trained as the physical trigger for that state, so that with practice it becomes easier to return to.</p>
-<p>We teach this in plain language, from Daoist philosophy and from what students notice in their own bodies. You do the work yourself and judge the results yourself.</p>
-
-<h2>Why people practise here</h2>
-<p>The school starts from a hard assumption. Every day, work, screens and other people's demands take some of your vitality, and neigong is the practice of taking some of it back. The Yinfu Jing, a Daoist text, describes heaven, earth, people and things all feeding on one another:</p>
+<h2>Why we train</h2>
+<p>The school starts from a hard assumption. Work, screens and other people's demands take some of your vitality every day, and nobody hands it back. The Yinfu Jing, a Daoist text, says the whole world runs this way:</p>
 {YIN_SOURCE}
-<p>We read the passage as a practical instruction about keeping that exchange in proper measure, and the training is built around it. <a href="/what-is-neigong.html">More on neigong and the texts we teach from.</a></p>
+<p>We read the passage as an instruction. If everything takes, you learn to take in proper measure too, and the training is built for that. <a href="/what-is-neigong.html">More on neigong and the texts we teach from.</a></p>
+
+<h2>Who the class suits</h2>
+<p>The class suits people who want to be trained. Each class asks for your attention and your effort, and the coaching meets you at your level, whether you have never stood in a qigong stance or have practised a form for years. If you want a long flowing set done mainly as light exercise, a tai chi class will suit you better.</p>
+<p class="spots">The Saturday room has space for five more students.</p>
 
 <h2>Ways to train</h2>
 <div class="ways">
@@ -50,7 +56,7 @@ INDEX_BODY = f"""
 <section class="way">
 <h3><a href="/online-qigong-class.html">Online class</a></h3>
 <p class="way-meta">Saturdays, 10 am Eastern<br>Starts with one private lesson</p>
-<p>The Saturday class streamed live, with the same coaching in real time, after a one-hour private lesson online.</p>
+<p>The Saturday class streamed live, coached in real time, after a one-hour private lesson online.</p>
 </section>
 </div>
 
@@ -58,14 +64,29 @@ INDEX_BODY = f"""
 <p>Classes draw on four classical sets: 八段錦 Eight Pieces of Brocade, 香功 Fragrant Qigong, 易筋經 the Sinew Changing Classic, and the Five Yin Organ Exercise. <a href="/qigong-forms.html">More on the forms.</a></p>
 
 <h2>What it costs</h2>
-<p>The trial class is $20, tax included. After that, a drop-in class is $30 plus HST, or the Silver membership is $150 plus HST a month. It covers the Saturday neigong class every week, Saturday Reiki from 11 am to 1 pm, one private one-hour Reiki session (in person or by distance) or a 30-minute divination coaching session each month, and every Queen City Curio class and event, at Wuji Xuan Life Wellness and Queen City Curio in the same building. Unused sessions do not roll over. <a href="/qigong-class-cost.html">Full pricing.</a></p>
+<p>Your first class is $20, tax included. After that, a drop-in is $30 plus HST, or the Silver membership is $150 plus HST a month. Silver covers the Saturday class every week, Saturday Reiki from 11 am to 1 pm, one private session each month (a one-hour Reiki session in person or by distance, or a 30-minute divination coaching session), and every Queen City Curio class and event in the same building. Unused sessions do not roll over. <a href="/qigong-class-cost.html">Full pricing.</a></p>
 
 <h2>Who teaches</h2>
 <div class="teacher"><picture><source type="image/webp" srcset="/assets/img/zachary-lui-240.webp 1x, /assets/img/zachary-lui-480.webp 2x"><img src="/assets/img/zachary-lui-240.jpg" srcset="/assets/img/zachary-lui-480.jpg 2x" width="240" height="240" alt="Zachary Lui, smiling, in a red changshan" loading="lazy"></picture>
-<p>Classes are taught by Zachary Lui, Master of Medical Qigong, Wu (巫) and Daoist priest by transmission in the Maoshan Shangqing lineage, qigong teacher and Wellness Officer of Wuji Xuan Life Wellness. He teaches at several Ontario Chinese medicine colleges.</p></div>
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson, trained directly under Robert Youngs, Director of IIMQ Canada. From Robert Youngs he also received the Mao Shan Shangqing (茅山上清) Daoist transmission. His master in spiritual work is his sifu (師父), Andrieh Vitimus. He is a Wu (巫), has practised qigong seriously since 2008, and teaches at multiple Chinese medicine colleges in Ontario.</p></div>
+<figure class="lineage" aria-label="Medical Qigong and Mao Shan Shangqing lineage">
+<ol>
+<li><b>Jerry Alan Johnson</b><span>Founder, IIMQ</span></li>
+<li><b>Robert Youngs</b><span>Director, IIMQ Canada</span></li>
+<li><b>Zachary Lui</b><span>Toronto Qigong</span></li>
+</ol>
+<figcaption>Medical Qigong and Mao Shan Shangqing (茅山上清) lineage, sifu (師父) to student.</figcaption>
+</figure>
+<figure class="lineage lineage-2" aria-label="Spiritual lineage">
+<ol>
+<li><b>Andrieh Vitimus</b><span>Sifu (師父), Results Over Image Institute</span></li>
+<li><b>Zachary Lui</b><span>Toronto Qigong</span></li>
+</ol>
+<figcaption>Spiritual lineage, sifu (師父) to student.</figcaption>
+</figure>
 
 <h2>Getting here</h2>
-<p>We are at 255 Broadview Ave, on the ground floor, in the same space as Wuji Xuan Life Wellness. Use the commercial door; the door next to it is a private residence. The school is closed Mondays.</p>
+<p>255 Broadview Ave, ground floor, in the same space as Wuji Xuan Life Wellness. Use the commercial door; the door next to it is a private residence. Closed Mondays.</p>
 """
 
 CLASS_FAQ = [
@@ -77,10 +98,10 @@ CLASS_FAQ = [
 ]
 
 CLASS_BODY = """
-<figure class="photo">
-<picture><source type="image/webp" srcset="/assets/img/fragrant-qigong-720.webp 720w, /assets/img/fragrant-qigong-1080.webp 1080w" sizes="(max-width: 900px) 100vw, 700px">
-<img src="/assets/img/fragrant-qigong-1080.jpg" srcset="/assets/img/fragrant-qigong-720.jpg 720w, /assets/img/fragrant-qigong-1080.jpg 1080w" sizes="(max-width: 900px) 100vw, 700px" width="1080" height="810" alt="Zachary Lui in a red robe, arms open, demonstrating a Fragrant Qigong movement in front of a carved wooden cabinet at 255 Broadview Ave" loading="lazy"></picture>
-<figcaption>Fragrant Qigong (香功), taught at 255 Broadview Ave.</figcaption>
+<figure class="photo photo-side">
+<picture><source type="image/webp" srcset="/assets/img/fragrant-state-480.webp 480w, /assets/img/fragrant-state-760.webp 760w" sizes="(max-width: 600px) 100vw, 320px">
+<img src="/assets/img/fragrant-state-760.jpg" srcset="/assets/img/fragrant-state-480.jpg 480w, /assets/img/fragrant-state-760.jpg 760w" sizes="(max-width: 600px) 100vw, 320px" width="760" height="950" alt="Zachary Lui in a red robe, hands held low in front of the body in a Fragrant Qigong posture, at 255 Broadview Ave" loading="lazy"></picture>
+<figcaption>Fragrant Qigong (香功). Hands low, attention held.</figcaption>
 </figure>
 <p>The Saturday class is technically a neigong class. We use qigong forms as the vehicle and spend the hour on what happens inside them. It runs in person at our Broadview Avenue school and live online at the same time, with the same coaching for both rooms.</p>
 
@@ -94,7 +115,7 @@ CLASS_BODY = """
 <p>If you are looking for a long flowing set done mainly as exercise, a tai chi class may suit you better. This class spends its time on what each movement does to your state.</p>
 
 <h2>Booking the trial</h2>
-<p><a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial</a> (tax included, paid by card). The trial covers one class. Your second class, also in person at 255 Broadview Ave, is a $30 plus HST drop-in or part of the Silver membership; after that you can join online any week. If you can only join online, start with a one-hour private lesson online: text 416-595-5525. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
+<p>Your first Saturday costs $20, tax included, and you leave it with at least one movement to practise that week. <a href="https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E">Book the $20 trial</a> by card and you are on the list. The trial covers one class. Your second class, also in person at 255 Broadview Ave, is a $30 plus HST drop-in or part of the Silver membership; after that you can join online any week. If you can only join online, start with a one-hour private lesson online: text 416-595-5525. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
 <p>Keep reading: <a href="/what-is-neigong.html">what neigong is and how we teach it</a>, <a href="/online-qigong-class.html">joining the Saturday class online</a>, and <a href="/qigong-class-cost.html">prices</a>.</p>
 """
 
@@ -217,6 +238,11 @@ NEIGONG_BODY = f"""
 """
 
 FORMS_BODY = '''
+<figure class="photo">
+<picture><source type="image/webp" srcset="/assets/img/drawing-the-bow-720.webp 720w, /assets/img/drawing-the-bow-1080.webp 1080w" sizes="(max-width: 900px) 100vw, 700px">
+<img src="/assets/img/drawing-the-bow-1080.jpg" srcset="/assets/img/drawing-the-bow-720.jpg 720w, /assets/img/drawing-the-bow-1080.jpg 1080w" sizes="(max-width: 900px) 100vw, 700px" width="1080" height="920" alt="Zachary Lui in a red robe drawing the bow, one fist at the chest and the other arm extended, from the Eight Pieces of Brocade" fetchpriority="high"></picture>
+<figcaption>Drawing the bow, from the Eight Pieces of Brocade (八段錦).</figcaption>
+</figure>
 <p>Qigong forms are the vehicle for the neigong training. These are four of the classical sets practised at the school, at 255 Broadview Ave and in the live online class.</p>
 
 <ol class="forms">
@@ -246,8 +272,8 @@ PAGES = [
       cta_h="Try one Saturday", cta_p="The $20 trial is in person at 255 Broadview, tax included. Joining only online: start with a one-hour private lesson. Text or call 416-595-5525 with your name.",
       title="Toronto Qigong | Neigong Classes in Riverdale and Online",
       desc="Neigong and qigong classes in Toronto and live online. Saturdays 10 to 11 am at 255 Broadview Ave, in person first, then online. Private lessons too.",
-      h1="Qigong and neigong classes in Toronto and online",
-      lede="A Saturday neigong class at 255 Broadview Ave in Riverdale, in person and live online. Three to five movements per class, each one coached.",
+      h1="Neigong and qigong classes in Toronto and online",
+      lede="The world draws on your vitality every day. On Saturdays at 255 Broadview Ave in Riverdale, and live online, you train to keep what is yours, three to five movements an hour, each coached until you can call its state up on your own.",
       body=INDEX_BODY, faqs=INDEX_FAQ),
  dict(slug="neigong-class.html",
       cta_h="Book this Saturday", cta_p="Text 416-595-5525 with your name. New students come in person for their first two classes. Class starts at 10 am.",
