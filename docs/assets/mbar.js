@@ -10,6 +10,6 @@
       if(e.target===hero) past=!e.isIntersecting&&e.boundingClientRect.top<0;
     });
     update();
-  });
+  }, {rootMargin:"0px 0px -64px 0px"});
   document.querySelectorAll(".hero-cta,.card .btn,.close .btn").forEach(function(el){io.observe(el)});
 })();
