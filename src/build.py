@@ -32,7 +32,7 @@ def business_schema():
          "addressRegion":SITE["region"],"addressCountry":SITE["country"]}
     if SITE["postal"]: a["postalCode"] = SITE["postal"]
     s = {"@type":["LocalBusiness","EducationalOrganization"],"@id":SITE["domain"]+"/#school",
-         "name":SITE["name"],"url":SITE["domain"]+"/","image":SITE["domain"]+"/assets/img/baduanjin-hero-1080.jpg","telephone":SITE["phone_e164"],"email":SITE["email"],
+         "name":SITE["name"],"url":SITE["domain"]+"/","image":SITE["domain"]+"/assets/img/palm-hero-980.jpg","telephone":SITE["phone_e164"],"email":SITE["email"],
          "address":a,"areaServed":["Toronto","Riverdale","Leslieville","East York","Canada"],
          "knowsAbout":["Qigong","Neigong","Baduanjin (Eight Pieces of Brocade)","Fragrant Qigong (Xianggong)","Yijinjing (Sinew Changing Classic)","Huangdi Yinfu Jing"],
          "parentOrganization":{"@type":"Organization","name":SITE["operator"],"url":"https://wujixuan.ca/"},
@@ -54,7 +54,8 @@ def business_schema():
 def teacher_schema():
     return {"@type":"Person","@id":SITE["domain"]+"/#teacher","name":"Zachary Lui","image":SITE["domain"]+"/assets/img/zachary-lui-480.jpg","jobTitle":"Qigong and neigong teacher",
             "worksFor":{"@id":SITE["domain"]+"/#school"},"knowsAbout":["Qigong","Neigong"],
-            "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"certificate","name":"Master of Medical Qigong"}}
+            "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"certificate","name":"Master of Medical Qigong","recognizedBy":{"@type":"Organization","name":"Medical Qigong Canada"}},
+            "description":"Master of Medical Qigong, trained by Robert Youngs of Medical Qigong Canada in the lineage of Jerry Alan Johnson. Wu and Daoist priest by transmission, Maoshan Shangqing lineage."}
 
 def webpage_schema(url, title, desc):
     return {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"en-CA",
@@ -78,12 +79,12 @@ def faq_html(faqs):
     return "\n".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q,a in faqs)
 
 def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema=None, cta_h='Book a trial class', cta_p=None):
-    hero = ('<p class="statement">The day takes from you. Here you train to take it&nbsp;back.</p>\n' if slug=="index.html" else "")
+    hero = ('<p class="statement">Your vitality is yours to reclaim. Nobody&rsquo;s permission&nbsp;required.</p>\n' if slug=="index.html" else "")
     hero_cta = ('<p class="hero-cta"><a class="btn" href="' + SITE['trial_url'] + '">Book your $20 first class</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>\n<p class="hero-note">Saturdays, 10 am. In person at 255 Broadview, live online. Space for five more students.</p>\n') if slug=="index.html" else ""
-    hero_img = ('<figure class="hero-photo"><picture><source type="image/webp" srcset="/assets/img/baduanjin-hero-720.webp 720w, /assets/img/baduanjin-hero-1080.webp 1080w" sizes="(max-width: 900px) 100vw, 520px">'
-                '<img src="/assets/img/baduanjin-hero-1080.jpg" srcset="/assets/img/baduanjin-hero-720.jpg 720w, /assets/img/baduanjin-hero-1080.jpg 1080w" sizes="(max-width: 900px) 100vw, 520px" width="1080" height="920" '
-                'alt="Zachary Lui in a red robe, both arms raised high in a Baduanjin movement, at the Toronto Qigong studio, 255 Broadview Ave" fetchpriority="high"></picture>'
-                '<figcaption>Eight Pieces of Brocade (八段錦), first movement.</figcaption></figure>\n') if slug=="index.html" else ""
+    hero_img = ('<figure class="hero-photo"><picture><source type="image/webp" srcset="/assets/img/palm-hero-720.webp 720w, /assets/img/palm-hero-980.webp 980w" sizes="(max-width: 900px) 100vw, 520px">'
+                '<img src="/assets/img/palm-hero-980.jpg" srcset="/assets/img/palm-hero-720.jpg 720w, /assets/img/palm-hero-980.jpg 980w" sizes="(max-width: 900px) 100vw, 520px" width="980" height="920" '
+                'alt="Zachary Lui in a red robe, looking straight at the camera, one palm pushed out toward the viewer in a Baduanjin movement, at 255 Broadview Ave" fetchpriority="high"></picture>'
+                '<figcaption>Eight Pieces of Brocade (八段錦).</figcaption></figure>\n') if slug=="index.html" else ""
     cta_p = cta_p or "Pay online by card and you are booked. Questions first? Text " + SITE['phone'] + "."
     url = SITE["domain"] + "/" + ("" if slug=="index.html" else slug)
     graph = [business_schema()]
@@ -135,7 +136,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <meta property="og:image" content="{SITE['domain']}/assets/img/og-class.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Zachary Lui, arms raised in a Baduanjin movement, beside the words: The day takes. Neigong takes it back.">
+<meta property="og:image:alt" content="Zachary Lui pushing one palm toward the camera, beside the words: Your vitality is yours to reclaim. Nobody's permission required.">
 <meta property="og:locale" content="en_CA">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>

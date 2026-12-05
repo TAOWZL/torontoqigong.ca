@@ -68,7 +68,15 @@ INDEX_BODY = f"""
 
 <h2>Who teaches</h2>
 <div class="teacher"><picture><source type="image/webp" srcset="/assets/img/zachary-lui-240.webp 1x, /assets/img/zachary-lui-480.webp 2x"><img src="/assets/img/zachary-lui-240.jpg" srcset="/assets/img/zachary-lui-480.jpg 2x" width="240" height="240" alt="Zachary Lui, smiling, in a red changshan" loading="lazy"></picture>
-<p>Classes are taught by Zachary Lui, Master of Medical Qigong, Wu (巫) and Daoist priest by transmission in the Maoshan Shangqing lineage, and instructor at multiple Chinese medicine colleges in Ontario.</p></div>
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong, trained by Robert Youngs of Medical Qigong Canada in the lineage of Jerry Alan Johnson. He is a Wu (巫) and Daoist priest by transmission in the Maoshan Shangqing lineage, and an instructor at multiple Chinese medicine colleges in Ontario.</p></div>
+<figure class="lineage" aria-label="Medical Qigong teaching lineage">
+<ol>
+<li><b>Jerry Alan Johnson</b><span>Medical Qigong system</span></li>
+<li><b>Robert Youngs</b><span>Medical Qigong Canada</span></li>
+<li><b>Zachary Lui</b><span>Toronto Qigong</span></li>
+</ol>
+<figcaption>Medical Qigong lineage, teacher to student.</figcaption>
+</figure>
 
 <h2>Getting here</h2>
 <p>255 Broadview Ave, ground floor, in the same space as Wuji Xuan Life Wellness. Use the commercial door; the door next to it is a private residence. Closed Mondays.</p>
@@ -223,6 +231,11 @@ NEIGONG_BODY = f"""
 """
 
 FORMS_BODY = '''
+<figure class="photo">
+<picture><source type="image/webp" srcset="/assets/img/drawing-the-bow-720.webp 720w, /assets/img/drawing-the-bow-1080.webp 1080w" sizes="(max-width: 900px) 100vw, 700px">
+<img src="/assets/img/drawing-the-bow-1080.jpg" srcset="/assets/img/drawing-the-bow-720.jpg 720w, /assets/img/drawing-the-bow-1080.jpg 1080w" sizes="(max-width: 900px) 100vw, 700px" width="1080" height="920" alt="Zachary Lui in a red robe drawing the bow, one fist at the chest and the other arm extended, from the Eight Pieces of Brocade" fetchpriority="high"></picture>
+<figcaption>Drawing the bow, from the Eight Pieces of Brocade (八段錦).</figcaption>
+</figure>
 <p>Qigong forms are the vehicle for the neigong training. These are four of the classical sets practised at the school, at 255 Broadview Ave and in the live online class.</p>
 
 <ol class="forms">
@@ -253,7 +266,7 @@ PAGES = [
       title="Toronto Qigong | Neigong Classes in Riverdale and Online",
       desc="Neigong and qigong classes in Toronto and live online. Saturdays 10 to 11 am at 255 Broadview Ave, in person first, then online. Private lessons too.",
       h1="Neigong and qigong classes in Toronto and online",
-      lede="A Saturday class at 255 Broadview Ave in Riverdale, live online at the same time. Three to five movements an hour, each one coached until you can call its state up on your own.",
+      lede="The world draws on your vitality every day. On Saturdays at 255 Broadview Ave in Riverdale, and live online, you train to keep what is yours, three to five movements an hour, each coached until you can call its state up on your own.",
       body=INDEX_BODY, faqs=INDEX_FAQ),
  dict(slug="neigong-class.html",
       cta_h="Book this Saturday", cta_p="Text 416-595-5525 with your name. New students come in person for their first two classes. Class starts at 10 am.",
