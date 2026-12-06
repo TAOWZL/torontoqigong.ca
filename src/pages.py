@@ -242,6 +242,7 @@ FORMS_BODY = '''
 <li><span class="zh" lang="zh-Hant">八段錦</span><b>Eight Pieces of Brocade</b><span class="py">Bāduànjǐn</span><span class="note">The standard eight-movement set</span></li>
 <li><span class="zh" lang="zh-Hant">香功</span><b>Fragrant Qigong</b><span class="py">Xiānggōng</span></li>
 <li><span class="zh" lang="zh-Hant">易筋經</span><b>Sinew Changing Classic</b><span class="py">Yìjīnjīng</span></li>
+<li><span class="zh" lang="zh-Hant">站樁</span><b>Standing Post</b><span class="py">Zhàn zhuāng</span></li>
 <li><span class="zh" lang="zh-Hant">游龍功</span><b>Swimming Dragon</b><span class="py">Yóulónggōng</span></li>
 <li><span class="zh" lang="zh-Hant">洗髓功</span><b>Bone Marrow Washing</b><span class="py">Xǐsuǐgōng</span></li>
 <li><span class="zh" lang="zh-Hant">楊式太極拳</span><b>Yang style Taijiquan</b><span class="py">Yángshì Tàijíquán</span></li>
