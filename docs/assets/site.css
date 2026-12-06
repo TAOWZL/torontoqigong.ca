@@ -211,3 +211,8 @@ ul.forms-plain .note{margin:0;padding:0;border:0}
 }
 .taught{font-size:var(--text-base);color:var(--color-ink);border-top:var(--rule-hair);border-bottom:var(--rule-hair);padding:var(--space-sm) 0;margin:var(--space-md) 0 var(--space-lg)}
 .taught span{display:block;font-size:var(--text-sm);font-weight:600;letter-spacing:.04em;color:var(--color-accent-deep);margin-bottom:var(--space-2xs)}
+/* Hero: H1 as a label above the statement */
+.lead-hero h1,.lead-hero h1:where(*){font-family:var(--font-body);font-weight:600;font-size:var(--text-base);line-height:1.35;letter-spacing:.02em;color:var(--color-accent-deep);margin:0 0 var(--space-sm)}
+.lead-hero .lede{color:var(--color-ink);font-size:var(--text-lg)}
+.hero-note:empty{display:none}
+@media (max-width:600px){.lead-hero h1{font-size:var(--text-base)}.lead-hero .lede{font-size:var(--text-base)}}

@@ -98,7 +98,7 @@ def _v(f):
 
 def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema=None, cta_h='Book your first class', cta_p=None):
     hero = ('<p class="statement">Your vitality is yours to reclaim. Nobody&rsquo;s permission&nbsp;required.</p>\n' if slug=="index.html" else "")
-    hero_note = f"Saturdays, 10 am. In person at 255 Broadview, live online. {SITE['seats_note']}".strip()
+    hero_note = SITE["seats_note"].strip()
     hero_cta = ('<p class="hero-cta"><a class="btn" href="' + SITE['trial_url'] + '">' + BOOK_LABEL + '</a><a class="hero-alt" href="/neigong-class.html">How the Saturday class works</a></p>\n<p class="hero-note">' + hero_note + '</p>\n') if slug=="index.html" else ""
     hero_img = ('<figure class="hero-photo"><picture><source type="image/webp" srcset="/assets/img/zachary-lui-hero-720.webp 720w, /assets/img/zachary-lui-hero-980.webp 980w" sizes="(max-width: 900px) calc(100vw - 32px), 520px">'
                 '<img src="/assets/img/zachary-lui-hero-980.jpg" srcset="/assets/img/zachary-lui-hero-720.jpg 720w, /assets/img/zachary-lui-hero-980.jpg 980w" sizes="(max-width: 900px) calc(100vw - 32px), 520px" width="980" height="920" '
