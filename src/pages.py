@@ -242,12 +242,12 @@ FORMS_BODY = '''
 <p>Qigong forms are the vehicle for the neigong training. These are the forms and practices taught at the school, in person at 255 Broadview Ave and online.</p>
 
 <ol class="forms">
-<li><span class="zh" lang="zh-Hant">八段錦</span><b>Eight Pieces of Brocade</b> <span class="py">Bāduànjǐn</span></li>
+<li><span class="zh" lang="zh-Hant">八段錦</span><b>Eight Pieces of Brocade</b> <span class="py">Bāduànjǐn</span>, the standard eight-movement set</li>
 <li><span class="zh" lang="zh-Hant">香功</span><b>Fragrant Qigong</b> <span class="py">Xiānggōng</span></li>
 <li><span class="zh" lang="zh-Hant">易筋經</span><b>Sinew Changing Classic</b> <span class="py">Yìjīnjīng</span></li>
 <li><b>Daoist Five Yin Organ Exercise</b></li>
 <li><b>Cleansing forms</b>, including Pulling Down the Heavens</li>
-<li><b>Swimming Dragon</b></li>
+<li><span class="zh" lang="zh-Hant">游龍功</span><b>Swimming Dragon</b> <span class="py">Yóulónggōng</span></li>
 <li><b>Condense Breathing</b></li>
 <li><b>Bone Marrow Washing</b></li>
 <li><b>Yang style Taijiquan</b></li>
