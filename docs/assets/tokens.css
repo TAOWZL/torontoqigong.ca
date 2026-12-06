@@ -9,7 +9,7 @@
   --color-paper-2: oklch(94.6% 0.018 78);
   --color-card: oklch(99.2% 0.005 80);
   --color-ink: oklch(23% 0.012 45);
-  --color-ink-2: oklch(42% 0.012 45);
+  --color-ink-2: oklch(37% 0.012 45);
   --color-rule: oklch(86% 0.02 70);
   --color-accent: oklch(50.5% 0.19 27);
   --color-accent-deep: oklch(41% 0.16 27);
@@ -21,7 +21,7 @@
   --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-cjk: "Noto Serif TC", "Songti TC", "PMingLiU", "MingLiU", serif;
 
-  --text-sm: 1.0625rem; --text-base: 1.25rem; --text-lg: 1.375rem;
+  --text-sm: 1.125rem; --text-base: 1.25rem; --text-lg: 1.375rem;
   --text-xl: 1.75rem; --text-2xl: 2.3rem; --text-display: clamp(2.6rem, 6.5vw, 4.6rem);
 
   --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px;
