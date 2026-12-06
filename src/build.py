@@ -23,7 +23,7 @@ SITE = {
     "trial_url": "https://buy.stripe.com/8x228qePkgwX3b0cWZ3Nm0E", "monthly_url": "https://buy.stripe.com/9B600i36C6Wn26Wf573Nm0j",
     "portal_url": "https://billing.stripe.com/p/login/eVqbJ0ePkfsTfXMaOR3Nm00",
     "silver_reiki": "Saturday Reiki training on the 2nd and 4th Saturdays from 11 am to 1 pm (entry by interview)",  # matches the Stripe Silver confirmation
-    "seats_note": "Space for five more students as of December 2026.", "seats_note_set": "2026-12-04",  # owner, Dec 4 2026: at most 5 more
+    "seats_note": "In-person class: space for five more students as of December 2026. Online places are not limited.", "seats_note_set": "2026-12-04",  # owner, Dec 4 2026: at most 5 more
     "noindex": False,         # set True only for a staging build
     "map_url": "https://maps.google.com/?cid=4381801020569972829",
     "sameAs": ["https://maps.google.com/?cid=4381801020569972829"],  # Google listing only. Toronto Qigong has no social accounts of its own (Zac, Nov 20 2026); never add Wuji or Lane Z accounts here
