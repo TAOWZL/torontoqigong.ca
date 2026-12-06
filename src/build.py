@@ -54,6 +54,7 @@ def business_schema():
          "makesOffer":[
            {"@type":"Offer","name":"First class","price":"20.00","priceCurrency":"CAD","priceSpecification":{"@type":"PriceSpecification","price":"20.00","priceCurrency":"CAD","valueAddedTaxIncluded":True},"description":"One Saturday neigong class in person. Tax included."},
            {"@type":"Offer","name":"Drop-in class","price":"30.00","priceCurrency":"CAD","priceSpecification":{"@type":"PriceSpecification","price":"30.00","priceCurrency":"CAD","valueAddedTaxIncluded":False},"description":"One Saturday neigong class after your first class. Plus HST."},
+           {"@type":"Offer","name":"Private lesson","price":"150.00","priceCurrency":"CAD","priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"HOUR","valueAddedTaxIncluded":False},"description":"One-hour private lesson, in person at 255 Broadview Ave or online. Plus HST."},
            {"@type":"Offer","name":"Silver membership","price":"150.00","priceCurrency":"CAD",
             "priceSpecification":{"@type":"UnitPriceSpecification","price":"150.00","priceCurrency":"CAD","unitText":"MONTH","valueAddedTaxIncluded":False},
             "description":"Saturday neigong class every week, "+SITE["silver_reiki"]+", one private one-hour Reiki session (in person or distance) or one 30-minute divination coaching session each month, and Queen City Curio classes. Plus HST."}]}

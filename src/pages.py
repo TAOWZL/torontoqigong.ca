@@ -2,7 +2,7 @@ YIN_SOURCE = """<figure class="source">
 <span class="zh" lang="zh-Hant">天地，萬物之盜；<br>萬物，人之盜；<br>人，萬物之盜。<br>三盜既宜，三才既安。</span>
 <span class="py">Tiāndì, wànwù zhī dào; wànwù, rén zhī dào; rén, wànwù zhī dào. Sān dào jì yí, sān cái jì ān.</span>
 <p>Heaven and earth rob the ten thousand things. The ten thousand things rob people. People rob the ten thousand things. When the three robberies are in proper measure, the three powers (heaven, earth and people) are at peace.</p>
-<figcaption class="cite">Huangdi Yinfu Jing <span class="zh" lang="zh-Hant">黃帝陰符經</span> (Yellow Emperor's Scripture of the Hidden Talisman), middle section, received text. English gloss by Toronto Qigong. <span class="zh" lang="zh-Hant">盜</span> dào means to rob or steal.</figcaption>
+<figcaption class="cite">Huangdi Yinfu Jing <span class="zh" lang="zh-Hant">黃帝陰符經</span> (Yellow Emperor's Scripture of the Hidden Talisman), middle chapter, from the text preserved in the <span class="zh" lang="zh-Hant">正統道藏</span> Zhengtong Daozang (Daoist Canon of 1445). English gloss by Toronto Qigong. <span class="zh" lang="zh-Hant">盜</span> dào means to rob or steal.</figcaption>
 </figure>"""
 
 INDEX_FAQ = [
@@ -33,7 +33,7 @@ INDEX_BODY = f"""
 <p>We teach it in plain language, from Daoist philosophy and from what you notice in your own body. You do the work and you judge the results. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
 
 <h2 id="teacher">Who teaches</h2>
-<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. He trained directly under Robert Youngs, Director of IIMQ Canada, and received the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) Daoist transmission from him. He is a Wu (<span class="zh" lang="zh-Hant">巫</span>) and Daoist priest of the Mao Shan Shangqing lineage. His spiritual master is Andrieh Vitimus. He has practised qigong seriously since 2008 and is an instructor at multiple TCM colleges in Ontario.</p>
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. He trained directly under Robert Youngs, Director of IIMQ Canada, and received the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) Daoist transmission from him. He is a Wu (<span class="zh" lang="zh-Hant">巫</span>), a ritual priest of the old Chinese shamanic tradition, and a Daoist priest of the Mao Shan Shangqing lineage. His spiritual master is Andrieh Vitimus. He has practised qigong seriously since 2008 and is an instructor at multiple TCM colleges in Ontario.</p>
 <figure class="lineage" aria-labelledby="lineage-cap">
 <div class="lines">
 <section class="line" aria-label="Daoist transmission">
@@ -51,7 +51,7 @@ INDEX_BODY = f"""
 </section>
 </div>
 <p class="line-to"><b>Zachary Lui</b><span>Master of Medical Qigong, IIMQ. Wu (<span class="zh" lang="zh-Hant">巫</span>) and Daoist priest, Mao Shan Shangqing lineage.</span></p>
-<figcaption id="lineage-cap">Teacher lines, Shifu (<span class="zh" lang="zh-Hant">師父</span>) to student. Each arrow is a direct transmission.</figcaption>
+<figcaption id="lineage-cap">Teacher lines, Shifu (<span class="zh" lang="zh-Hant">師父</span>, the teacher who hands down a lineage) to student. Each arrow is a direct transmission.</figcaption>
 </figure>
 
 <h2>Why we train</h2>
@@ -119,6 +119,7 @@ PRIVATE_FAQ = [
  ("When are private lessons available?", "Tuesday to Sunday by appointment. The school is closed Mondays."),
  ("Can private lessons be online?", "Yes. Online lessons use the same method as in-person lessons."),
  ("When do I pay?", "Private sessions are paid at booking."),
+ ("How long is a private lesson, and what does it cost?", "One hour, $150 plus HST, in person or online."),
 ]
 
 PRIVATE_BODY = """
@@ -137,12 +138,12 @@ PRIVATE_BODY = """
 </ol>
 
 <h2>Rates and booking</h2>
-<p>Text or call 416-595-5525 to book. Private sessions are paid at booking. Members of the Silver membership, the monthly plan, already get one private session each month, either a one-hour Reiki session or a 30-minute divination coaching session, as part of the $150 plus HST membership.</p>
+<p>A private lesson is one hour, $150 plus HST, in person at 255 Broadview Ave or online. Text or call 416-595-5525 to book. Private sessions are paid at booking. Members of the Silver membership, the monthly plan, already get one private session each month, either a one-hour Reiki session or a 30-minute divination coaching session, as part of the $150 plus HST membership.</p>
 """
 
 ONLINE_FAQ = [
  ("What do I need for the online class?", "A device that can join a live class, a stable connection, and enough floor space to stand and step."),
- ("How do I start online?", "With a one-hour private lesson online, which sets up the method so the live class works from home. After that, join the Saturday class live with the Silver membership at $150 plus HST a month, or a $30 plus HST drop-in. The $20 first class is in person only."),
+ ("How do I start online?", "With a one-hour private lesson online ($150 plus HST), which sets up the method so the live class works from home. After that, join the Saturday class live with the Silver membership at $150 plus HST a month, or a $30 plus HST drop-in. The $20 first class is in person only."),
  ("What time zone is the class in?", "Toronto time, Eastern. Saturdays from 10 to 11 am."),
 ]
 
@@ -160,7 +161,7 @@ ONLINE_BODY = """
 <p>One-to-one lessons are also available online, Tuesday to Sunday by appointment. They use the same five-senses method as in person. <a href="/private-qigong-lessons.html">How private lessons work.</a></p>
 
 <h2>Booking</h2>
-<p>Text 416-595-5525 to book your one-hour private lesson online. After it, you join the Saturday class live. To stay on, <a href="@@SILVER_URL@@">join the Silver membership</a>, the monthly plan.</p>
+<p>Text 416-595-5525 to book your one-hour private lesson online, $150 plus HST. After it, you join the Saturday class live. To stay on, <a href="@@SILVER_URL@@">join the Silver membership</a>, the monthly plan.</p>
 """
 
 COST_FAQ = [
@@ -190,7 +191,9 @@ COST_BODY = """
 
 
 <h2>Private lessons</h2>
-<p>One-to-one lessons are priced separately and paid at booking. Text or call 416-595-5525 for the current rate. <a href="/private-qigong-lessons.html">What a private lesson covers.</a></p>
+<div class="price"><h3>Private lesson</h3><div class="amt">$150 <small>+ HST / hour</small></div>
+<div><p>One hour, one to one, in person at 255 Broadview Ave or online. Paid at booking. Text or call 416-595-5525 to book.</p></div></div>
+<p> <a href="/private-qigong-lessons.html">What a private lesson covers.</a></p>
 
 <h2>Paying</h2>
 <p>By card online through the booking links above, or by e-transfer or in person at the school.</p>
@@ -219,7 +222,7 @@ NEIGONG_BODY = f"""
 <span class="zh" lang="zh-Hant">觀天之道，執天之行，盡矣。</span>
 <span class="py">Guān tiān zhī dào, zhí tiān zhī xíng, jìn yǐ.</span>
 <p>Observe the way of heaven, hold to the movement of heaven, and that is everything.</p>
-<figcaption class="cite">Huangdi Yinfu Jing <span class="zh" lang="zh-Hant">黃帝陰符經</span>, opening line, received text. English gloss by Toronto Qigong.</figcaption>
+<figcaption class="cite">Huangdi Yinfu Jing <span class="zh" lang="zh-Hant">黃帝陰符經</span>, opening line, from the text preserved in the <span class="zh" lang="zh-Hant">正統道藏</span> Zhengtong Daozang (Daoist Canon of 1445). English gloss by Toronto Qigong.</figcaption>
 </figure>
 <p>In class we apply it by watching what a movement does to you before deciding what it is for.</p>
 <p>The same text describes heaven and earth, people and things all taking from one another.</p>
@@ -243,6 +246,7 @@ FORMS_BODY = '''
 <li><span class="zh" lang="zh-Hant">香功</span><b>Fragrant Qigong</b> <span class="py">Xiānggōng</span></li>
 <li><span class="zh" lang="zh-Hant">易筋經</span><b>Sinew Changing Classic</b> <span class="py">Yìjīnjīng</span></li>
 <li><b>Daoist Five Yin Organ Exercise</b></li>
+<li><b>Cleansing forms</b>, including Pulling Down the Heavens</li>
 <li><b>Swimming Dragon</b></li>
 <li><b>Condense Breathing</b></li>
 <li><b>Bone Marrow Washing</b></li>
