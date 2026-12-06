@@ -209,3 +209,5 @@ ul.forms-plain .note{margin:0;padding:0;border:0}
   .hero-cta{margin-top:var(--space-lg)}
   .hero-photo img{max-height:380px;object-fit:cover;object-position:50% 20%}
 }
+.taught{font-size:var(--text-base);color:var(--color-ink);border-top:var(--rule-hair);border-bottom:var(--rule-hair);padding:var(--space-sm) 0;margin:var(--space-md) 0 var(--space-lg)}
+.taught span{display:block;font-size:var(--text-sm);font-weight:600;letter-spacing:.04em;color:var(--color-accent-deep);margin-bottom:var(--space-2xs)}

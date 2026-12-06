@@ -190,7 +190,7 @@ def page(slug, title, desc, h1, lede, body, faqs=None, crumbs=True, extra_schema
 <dl>
 <dt>When</dt><dd>Saturdays, 10 to 11 am</dd>
 <dt>Where</dt><dd>255 Broadview Ave, ground floor</dd>
-<dt>Teacher</dt><dd><a href="/#teacher">Zachary Lui</a>, Master of Medical Qigong, IIMQ</dd>
+<dt>Teacher</dt><dd><a href="/what-is-neigong.html#teacher">Zachary Lui</a>, Master of Medical Qigong, IIMQ</dd>
 <dt>Online</dt><dd>Live, after two in-person classes or one private lesson online</dd>
 <dt>First class</dt><dd>$20 in person, tax included</dd>
 <dt>Drop-in</dt><dd>$30 + HST</dd>
