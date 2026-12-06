@@ -12,7 +12,7 @@ INDEX_FAQ = [
 ]
 
 INDEX_BODY = f"""
-<p class="intro">Neigong (<span class="zh" lang="zh-Hant">內功</span>, nèigōng) means internal skill. You do slow standing movements and pay attention to what changes inside you.</p>
+<p class="intro">Toronto Qigong teaches neigong through qigong forms. Neigong (<span class="zh" lang="zh-Hant">內功</span>, nèigōng) means internal skill. You do slow standing movements and pay attention to what changes inside you.</p>
 <h2>What the hour does</h2>
 <p>Saturday, 10 am. The first movement is slow enough that you notice what it does to your breath, hands and spine. The teacher asks what you see, hear and feel. You adjust one thing and run it again. By eleven you have three to five movements, each paired with a state you can call back on your own, at your desk on a Tuesday.</p>
 
@@ -272,8 +272,8 @@ PAGES = [
       cta_h="Try one Saturday", cta_p="Your $20 first class is in person at 255 Broadview Ave, tax included, paid online by card. If you can only join online, text 416-595-5525 to book a one-hour private lesson online first.",
       title="Qigong and Neigong Classes in Toronto | Toronto Qigong",
       desc="Neigong and qigong classes in Toronto and live online. Saturdays 10 to 11 am at 255 Broadview Ave, in person first, then online. Private lessons too.",
-      h1="Qigong and neigong classes in Toronto and online",
-      lede='Toronto Qigong teaches neigong through qigong forms at 255 Broadview Ave in Riverdale, Toronto, and live online, Saturdays 10 to 11 am. Your first class is $20, tax included, in person.',
+      h1="<span>Qigong and neigong classes</span> <span>in Toronto and online</span>",
+      lede='Saturdays, 10 to 11 am, at 255 Broadview Ave in Riverdale and live online. Your first class is $20, tax included, in person.',
       body=INDEX_BODY, faqs=INDEX_FAQ),
  dict(slug="neigong-class.html",
       cta_h="Book your first Saturday", cta_p="Pay $20 online by card, tax included. New students come in person for their first two classes. Class starts at 10 am.",
