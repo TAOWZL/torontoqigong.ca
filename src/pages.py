@@ -242,19 +242,19 @@ FORMS_BODY = '''
 <p>Qigong forms are the vehicle for the neigong training. These are the forms and practices taught at the school, in person at 255 Broadview Ave and online.</p>
 
 <ol class="forms">
-<li><span class="zh" lang="zh-Hant">八段錦</span><b>Eight Pieces of Brocade</b> <span class="py">Bāduànjǐn</span></li>
+<li><span class="zh" lang="zh-Hant">八段錦</span><b>Eight Pieces of Brocade</b> <span class="py">Bāduànjǐn</span>, the standard eight-movement set</li>
 <li><span class="zh" lang="zh-Hant">香功</span><b>Fragrant Qigong</b> <span class="py">Xiānggōng</span></li>
 <li><span class="zh" lang="zh-Hant">易筋經</span><b>Sinew Changing Classic</b> <span class="py">Yìjīnjīng</span></li>
 <li><b>Daoist Five Yin Organ Exercise</b></li>
 <li><b>Cleansing forms</b>, including Pulling Down the Heavens</li>
-<li><b>Swimming Dragon</b></li>
+<li><span class="zh" lang="zh-Hant">游龍功</span><b>Swimming Dragon</b> <span class="py">Yóulónggōng</span></li>
 <li><b>Condense Breathing</b></li>
-<li><b>Bone Marrow Washing</b></li>
-<li><b>Yang style Taijiquan</b></li>
-<li><b>Microcosmic Orbit</b></li>
-<li><b>Macrocosmic Orbit</b></li>
-<li><b>Six Healing Sounds</b></li>
-<li><b>Closing self-patting routine</b></li>
+<li><span class="zh" lang="zh-Hant">洗髓功</span><b>Bone Marrow Washing</b> <span class="py">Xǐsuǐgōng</span></li>
+<li><span class="zh" lang="zh-Hant">楊式太極拳</span><b>Yang style Taijiquan</b> <span class="py">Yángshì Tàijíquán</span></li>
+<li><span class="zh" lang="zh-Hant">小周天</span><b>Microcosmic Orbit</b> <span class="py">Xiǎo Zhōutiān</span></li>
+<li><span class="zh" lang="zh-Hant">大周天</span><b>Macrocosmic Orbit</b> <span class="py">Dà Zhōutiān</span></li>
+<li><span class="zh" lang="zh-Hant">六字訣</span><b>Six Healing Sounds</b> <span class="py">Liùzìjué</span></li>
+<li><span class="zh" lang="zh-Hant">拍打功</span><b>Closing self-patting routine</b> <span class="py">Pāidǎgōng</span></li>
 </ol>
 
 <h2>How the forms are used in class</h2>
