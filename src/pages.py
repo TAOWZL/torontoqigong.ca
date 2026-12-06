@@ -34,7 +34,7 @@ INDEX_BODY = f"""
 <p>We teach it in plain language, from Daoist philosophy and from what you notice in your own body. You do the work and you judge the results. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
 
 <h2 id="teacher">Who teaches</h2>
-<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. He trained directly under Robert Youngs, Director of IIMQ Canada, and received the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) Daoist transmission from him. He is a Wu (<span class="zh" lang="zh-Hant">巫</span>), a ritual priest of the old Chinese shamanic tradition, and a Daoist priest of the Mao Shan Shangqing lineage. His spiritual master is Andrieh Vitimus. He has practised qigong seriously since 2008 and is an instructor at multiple TCM colleges in Ontario.</p>
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. He trained directly under Robert Youngs, Director of IIMQ Canada, and received the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) Daoist transmission from him. He is a Wu (<span class="zh" lang="zh-Hant">巫</span>), a ritual priest of the old Chinese shamanic tradition, and a Daoist priest of that lineage. His spiritual master is Andrieh Vitimus. He has practised qigong since 2008, presented as Qigong Master at the World Tai Chi &amp; Qigong Summit in April 2024, and is an instructor at multiple TCM colleges in Ontario.</p>
 <figure class="lineage" aria-labelledby="lineage-cap">
 <div class="lines">
 <section class="line" aria-label="Daoist transmission">
