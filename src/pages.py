@@ -272,7 +272,7 @@ PAGES = [
       cta_h="Try one Saturday", cta_p="Your $20 first class is in person at 255 Broadview Ave, tax included, paid online by card. If you can only join online, text 416-595-5525 to book a one-hour private lesson online first.",
       title="Qigong and Neigong Classes in Toronto | Toronto Qigong",
       desc="Neigong and qigong classes in Toronto and live online. Saturdays 10 to 11 am at 255 Broadview Ave, in person first, then online. Private lessons too.",
-      h1="Qigong and neigong classes in Toronto and online",
+      h1="<span>Qigong and neigong classes</span> <span>in Toronto and online</span>",
       lede='Saturdays, 10 to 11 am, at 255 Broadview Ave in Riverdale and live online. Your first class is $20, tax included, in person.',
       body=INDEX_BODY, faqs=INDEX_FAQ),
  dict(slug="neigong-class.html",

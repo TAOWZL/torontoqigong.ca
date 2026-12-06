@@ -220,3 +220,5 @@ ul.forms-plain .note{margin:0;padding:0;border:0}
 .statement span{display:block}
 .statement .s2{color:var(--color-accent-deep);font-style:italic}
 .lead-hero h1{color:var(--color-ink-2)}
+.lead-hero h1{margin-bottom:var(--space-lg);letter-spacing:.03em}
+@media (max-width:600px){.lead-hero h1 span{display:block}.lead-hero h1{line-height:1.5}}
