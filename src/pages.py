@@ -9,16 +9,12 @@ INDEX_FAQ = [
  ("Where is Toronto Qigong?", "255 Broadview Ave, ground floor, Toronto. Use the commercial door. The door beside it is residential."),
  ("When is the group class?", "Saturdays from 10 to 11 am. It runs in person at 255 Broadview and live online at the same time. New students take their first two classes in person. If you can only join online, start with a one-hour private lesson online."),
  ("How much does it cost?", "Your first class is $20, tax included, in person. After it, a single drop-in class is $30 plus HST. Ongoing students join the Silver membership at $150 plus HST per month."),
- ("What level is the class?", "Each class covers three to five movements, and the coaching is given to each person at their own level."),
- ("Is this qigong or neigong?", "Both words apply. We teach neigong, the internal side of practice, and we teach it through qigong forms."),
- ("How do I pay?", "By card online when you book, or by e-transfer or in person at the school."),
 ]
 
 INDEX_BODY = f"""
 <p class="intro">Neigong (<span class="zh" lang="zh-Hant">內功</span>, nèigōng) means internal skill. You do slow standing movements and pay attention to what changes inside you.</p>
 <h2>What the hour does</h2>
-<p>Saturday, 10 am. You take your place on the floor, and the first movement is slow enough that you can notice what it does to you, in your breath, in your hands, in your spine. The teacher asks what you see, hear and feel right now. You answer, you adjust one thing, and you run the movement again.</p>
-<p>By eleven you have three to five movements, each paired with a state you can practise calling back on Tuesday afternoon at your desk, with no room, no music and no teacher.</p>
+<p>Saturday, 10 am. The first movement is slow enough that you notice what it does to your breath, hands and spine. The teacher asks what you see, hear and feel. You adjust one thing and run it again. By eleven you have three to five movements, each paired with a state you can call back on your own, at your desk on a Tuesday.</p>
 
 <h2>The method</h2>
 <ol class="steps">
@@ -31,10 +27,11 @@ INDEX_BODY = f"""
 <img src="/assets/img/fragrant-state-760.jpg" srcset="/assets/img/fragrant-state-480.jpg 480w, /assets/img/fragrant-state-760.jpg 760w" sizes="(max-width: 600px) 100vw, 320px" width="760" height="950" alt="Zachary Lui in a red robe, hands held low in front of the body in a Fragrant Qigong posture, eyes level, at 255 Broadview Ave" loading="lazy"></picture>
 <figcaption>Fragrant Qigong (<span class="zh" lang="zh-Hant">香功</span>). Hands low, attention held.</figcaption>
 </figure>
-<p>We teach it in plain language, from Daoist philosophy and from what you notice in your own body. You do the work and you judge the results. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
+<p>You do the work and you judge the results. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
 
 <h2 id="teacher">Who teaches</h2>
-<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. He trained directly under Robert Youngs, Director of IIMQ Canada, and received the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) Daoist transmission from him. He is a Wu (<span class="zh" lang="zh-Hant">巫</span>), a ritual priest of the old Chinese shamanic tradition, and a Daoist priest of that lineage. His spiritual master is Andrieh Vitimus. He has practised qigong since 2008, was an invited lecturer on qigong at Penn State University in 2022, presented as Qigong Master at the World Tai Chi &amp; Qigong Summit in April 2024, and is an instructor at multiple TCM colleges in Ontario.</p>
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), Wu (<span class="zh" lang="zh-Hant">巫</span>) and Daoist priest of the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) lineage. <a href="/what-is-neigong.html#teacher">Full biography.</a></p>
+<p class="taught"><span>Taught at</span> Penn State University · World Tai Chi &amp; Qigong Summit · Ontario TCM colleges</p>
 <figure class="lineage" aria-labelledby="lineage-cap">
 <div class="lines">
 <section class="line" aria-label="Daoist transmission">
@@ -51,17 +48,15 @@ INDEX_BODY = f"""
 </ol>
 </section>
 </div>
-<p class="line-to"><b>Zachary Lui</b><span>Master of Medical Qigong, IIMQ. Wu (<span class="zh" lang="zh-Hant">巫</span>) and Daoist priest, Mao Shan Shangqing lineage.</span></p>
+<p class="line-to"><b>Zachary Lui</b><span>Teacher, Toronto Qigong</span></p>
 <figcaption id="lineage-cap">Teacher lines, Shifu (<span class="zh" lang="zh-Hant">師父</span>, the teacher who hands down a lineage) to student. Each arrow is a direct transmission.</figcaption>
 </figure>
 
 <h2>Why we train</h2>
-<p>Work, screens and other people's demands take some of your vitality every day, and nobody hands it back. The Yinfu Jing, a Daoist text, describes the same exchange.</p>
-{YIN_SOURCE}
-<p>We read the passage as an instruction. Neigong is how you take your vitality back, in proper measure. <a href="/what-is-neigong.html">More on neigong and the texts we teach from.</a></p>
+<p>Work, screens and other people's demands take some of your vitality every day, and nobody hands it back. Neigong is how you take it back, in proper measure. <a href="/what-is-neigong.html">The Daoist text behind it.</a></p>
 
 <h2>Who the class suits</h2>
-<p>Come if you want to be trained. Each class asks for your attention and your effort, and the coaching meets you at your level, whether you have never stood in a qigong stance or have practised a form for years. The movements are slow and done standing. You do not need to believe in qi.</p>
+<p>Come if you want to be trained. The coaching meets you at your level, whether you are new or have practised a form for years. The movements are slow and done standing. You do not need to believe in qi.</p>
 
 <h2>Ways to train</h2>
 <div class="ways">
@@ -81,8 +76,7 @@ INDEX_BODY = f"""
 <p>The Saturday class streamed live, coached in real time, after a one-hour private lesson online.</p>
 </section>
 </div>
-<p>Classes draw on qigong forms and practices including <span class="zh" lang="zh-Hant">八段錦</span> Baduanjin, <span class="zh" lang="zh-Hant">香功</span> Fragrant Qigong, <span class="zh" lang="zh-Hant">易筋經</span> Yijinjing and Yang style Taijiquan. <a href="/qigong-forms.html">All the forms and practices we teach.</a></p>
-<p>Your first class is $20, tax included. After that, a drop-in is $30 plus HST, or the Silver membership, the monthly plan, is $150 plus HST a month. Silver covers the Saturday class every week, @@SILVER_REIKI@@, one private session each month (a one-hour Reiki session in person or by distance, or a 30-minute divination coaching session), and Queen City Curio classes in the same building. Unused sessions do not roll over. <a href="/qigong-class-cost.html">Full pricing.</a></p>
+<p><a href="/qigong-forms.html">The forms we teach</a> · <a href="/qigong-class-cost.html">Full pricing</a></p>
 """
 
 CLASS_FAQ = [
@@ -225,10 +219,12 @@ NEIGONG_BODY = f"""
 <p>Observe the way of heaven, hold to the movement of heaven, and that is everything.</p>
 <figcaption class="cite">Huangdi Yinfu Jing <span class="zh" lang="zh-Hant">黃帝陰符經</span>, opening line, received text, as transmitted in the <span class="zh" lang="zh-Hant">正統道藏</span> Zhengtong Daozang (Daoist Canon of 1445). English gloss by Toronto Qigong.</figcaption>
 </figure>
-<p>In class we apply it by watching what a movement does to you before deciding what it is for.</p>
-<p>The same text describes heaven and earth, people and things all taking from one another.</p>
+<p>In class that means watching what a movement does to you before deciding what it is for. The same text describes heaven and earth, people and things all taking from one another.</p>
 {YIN_SOURCE}
-<p>The school takes its stance from this passage. We assume the world takes vitality from you every day, and we train to take it back in proper measure.</p>
+<p>We train to take that vitality back, in proper measure.</p>
+
+<h2 id="teacher">The teacher</h2>
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. He trained directly under Robert Youngs, Director of IIMQ Canada, and received the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) Daoist transmission from him. He is a Wu (<span class="zh" lang="zh-Hant">巫</span>), a ritual priest of the old Chinese shamanic tradition, and a Daoist priest of that lineage. His spiritual master is Andrieh Vitimus. He has practised qigong since 2008, was an invited lecturer on qigong at Penn State University in 2022, presented as Qigong Master at the World Tai Chi &amp; Qigong Summit in April 2024, and is an instructor at multiple TCM colleges in Ontario.</p>
 
 <h2>Scope of the training</h2>
 <p>The training is a practice of attention and state. Classes do not diagnose or treat any condition, and neigong is not a substitute for medical care.</p>
