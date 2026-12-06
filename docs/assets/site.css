@@ -73,10 +73,6 @@ article .price h2{margin:0;padding-top:0;border-top:0;clear:none;font-size:var(-
 .price ul{margin:var(--space-xs) 0 0;padding-left:1.1em}
 
 /* Forms list */
-ol.forms{list-style:none;padding:0;margin:var(--space-lg) 0;border-top:var(--rule-hair)}
-ol.forms li{padding:var(--space-md) 0;border-bottom:var(--rule-hair)}
-ol.forms .zh{font-size:var(--text-xl);color:var(--color-accent);margin-right:var(--space-sm)}
-ol.forms b{font-family:var(--font-display);font-weight:500;font-size:var(--text-lg)}
 
 /* FAQ */
 details{border-bottom:var(--rule-hair);padding:var(--space-md) 0}
@@ -192,3 +188,15 @@ article h2{clear:both}
 .lineage li > span,.lineage .line-to > span{display:block;font-size:var(--text-sm);color:var(--color-ink-2);margin-top:var(--space-2xs)}
 .lineage figcaption{font-size:var(--text-sm);color:var(--color-ink-2);margin-top:var(--space-sm)}
 .lineage .line-title .zh{white-space:nowrap}
+
+ul.forms{list-style:none;padding:0;margin:var(--space-lg) 0 var(--space-xl);display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:var(--space-md)}
+ul.forms li{display:flex;flex-direction:column;gap:var(--space-2xs);background:var(--color-card);border:var(--rule-hair);border-top:3px solid var(--color-accent);border-radius:var(--radius-md);padding:var(--space-md) var(--space-lg) var(--space-lg)}
+ul.forms .zh{font-size:var(--text-2xl);line-height:1.25;letter-spacing:.06em;color:var(--color-accent);margin-bottom:var(--space-xs);word-break:keep-all}
+ul.forms b{font-family:var(--font-display);font-weight:600;font-size:var(--text-lg);line-height:1.25;color:var(--color-ink)}
+ul.forms .py{font-style:italic;font-size:var(--text-base);color:var(--color-ink-2)}
+ul.forms .note{font-size:var(--text-sm);color:var(--color-ink-2);margin-top:var(--space-xs);padding-top:var(--space-xs);border-top:var(--rule-hair)}
+ul.forms-plain li{border-top-color:var(--color-gold)}
+ul.forms-plain{grid-template-columns:1fr;gap:var(--space-sm)}
+ul.forms-plain li{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:var(--space-2xs) var(--space-md);padding:var(--space-md) var(--space-lg)}
+ul.forms-plain .note{margin:0;padding:0;border:0}
+@media (max-width:480px){ul.forms li{padding:var(--space-sm) var(--space-md) var(--space-md)}ul.forms{gap:var(--space-sm)}}

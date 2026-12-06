@@ -241,21 +241,24 @@ FORMS_BODY = '''
 </figure>
 <p>Qigong forms are the vehicle for the neigong training. These are the forms and practices taught at the school, in person at 255 Broadview Ave and online.</p>
 
-<ol class="forms">
-<li><span class="zh" lang="zh-Hant">八段錦</span><b>Eight Pieces of Brocade</b> <span class="py">Bāduànjǐn</span>, the standard eight-movement set</li>
-<li><span class="zh" lang="zh-Hant">香功</span><b>Fragrant Qigong</b> <span class="py">Xiānggōng</span></li>
-<li><span class="zh" lang="zh-Hant">易筋經</span><b>Sinew Changing Classic</b> <span class="py">Yìjīnjīng</span></li>
+<ul class="forms">
+<li><span class="zh" lang="zh-Hant">八段錦</span><b>Eight Pieces of Brocade</b><span class="py">Bāduànjǐn</span><span class="note">The standard eight-movement set</span></li>
+<li><span class="zh" lang="zh-Hant">香功</span><b>Fragrant Qigong</b><span class="py">Xiānggōng</span></li>
+<li><span class="zh" lang="zh-Hant">易筋經</span><b>Sinew Changing Classic</b><span class="py">Yìjīnjīng</span></li>
+<li><span class="zh" lang="zh-Hant">游龍功</span><b>Swimming Dragon</b><span class="py">Yóulónggōng</span></li>
+<li><span class="zh" lang="zh-Hant">洗髓功</span><b>Bone Marrow Washing</b><span class="py">Xǐsuǐgōng</span></li>
+<li><span class="zh" lang="zh-Hant">楊式太極拳</span><b>Yang style Taijiquan</b><span class="py">Yángshì Tàijíquán</span></li>
+<li><span class="zh" lang="zh-Hant">小周天</span><b>Microcosmic Orbit</b><span class="py">Xiǎo Zhōutiān</span></li>
+<li><span class="zh" lang="zh-Hant">大周天</span><b>Macrocosmic Orbit</b><span class="py">Dà Zhōutiān</span></li>
+<li><span class="zh" lang="zh-Hant">六字訣</span><b>Six Healing Sounds</b><span class="py">Liùzìjué</span></li>
+<li><span class="zh" lang="zh-Hant">拍打功</span><b>Closing self-patting routine</b><span class="py">Pāidǎgōng</span></li>
+</ul>
+<h2>Further practices</h2>
+<ul class="forms forms-plain">
 <li><b>Daoist Five Yin Organ Exercise</b></li>
-<li><b>Cleansing forms</b>, including Pulling Down the Heavens</li>
-<li><span class="zh" lang="zh-Hant">游龍功</span><b>Swimming Dragon</b> <span class="py">Yóulónggōng</span></li>
+<li><b>Cleansing forms</b><span class="note">Including Pulling Down the Heavens</span></li>
 <li><b>Condense Breathing</b></li>
-<li><span class="zh" lang="zh-Hant">洗髓功</span><b>Bone Marrow Washing</b> <span class="py">Xǐsuǐgōng</span></li>
-<li><span class="zh" lang="zh-Hant">楊式太極拳</span><b>Yang style Taijiquan</b> <span class="py">Yángshì Tàijíquán</span></li>
-<li><span class="zh" lang="zh-Hant">小周天</span><b>Microcosmic Orbit</b> <span class="py">Xiǎo Zhōutiān</span></li>
-<li><span class="zh" lang="zh-Hant">大周天</span><b>Macrocosmic Orbit</b> <span class="py">Dà Zhōutiān</span></li>
-<li><span class="zh" lang="zh-Hant">六字訣</span><b>Six Healing Sounds</b> <span class="py">Liùzìjué</span></li>
-<li><span class="zh" lang="zh-Hant">拍打功</span><b>Closing self-patting routine</b> <span class="py">Pāidǎgōng</span></li>
-</ol>
+</ul>
 
 <h2>How the forms are used in class</h2>
 <p>A Saturday class takes three to five movements from a form and coaches where attention sits and what the breath does in each one. The form gives you the shape. The coaching also covers how to map the state that a movement produces across the five senses so you can return to it. Forms are taught in class, in person or live online, with the teacher watching and adjusting. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
