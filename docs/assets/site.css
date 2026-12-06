@@ -216,3 +216,7 @@ ul.forms-plain .note{margin:0;padding:0;border:0}
 .lead-hero .lede{color:var(--color-ink);font-size:var(--text-lg)}
 .hero-note:empty{display:none}
 @media (max-width:600px){.lead-hero h1{font-size:var(--text-base)}.lead-hero .lede{font-size:var(--text-base)}}
+.statement{max-width:none;color:var(--color-ink)}
+.statement span{display:block}
+.statement .s2{color:var(--color-accent-deep);font-style:italic}
+.lead-hero h1{color:var(--color-ink-2)}
