@@ -70,7 +70,7 @@ def teacher_schema():
             "worksFor":{"@id":SITE["domain"]+"/#school"},"knowsAbout":["Qigong","Neigong"],
             "hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"certificate","name":"Master of Medical Qigong","recognizedBy":{"@type":"Organization","name":"International Institute of Medical Qigong"}},
             "alumniOf":{"@type":"EducationalOrganization","name":"International Institute of Medical Qigong"},
-            "description":"Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. Trained directly under Robert Youngs, Director of IIMQ Canada. Mao Shan Shangqing Daoist transmission from Robert Youngs. Spiritual master: Andrieh Vitimus. Wu (巫) and Daoist priest, Mao Shan Shangqing lineage. Instructor at multiple TCM colleges in Ontario."}
+            "description":"Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. Trained directly under Robert Youngs, Director of IIMQ Canada. Mao Shan Shangqing Daoist transmission from Robert Youngs; Wu (巫) and Daoist priest of that lineage. Spiritual master: Andrieh Vitimus. Invited lecturer on qigong, Penn State University, 2022. Presented as Qigong Master at the World Tai Chi & Qigong Summit, April 2024. Instructor at multiple TCM colleges in Ontario."}
 
 def webpage_schema(url, title, desc):
     return {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"en-CA",

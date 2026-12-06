@@ -15,6 +15,7 @@ INDEX_FAQ = [
 ]
 
 INDEX_BODY = f"""
+<p class="intro">Neigong (<span class="zh" lang="zh-Hant">內功</span>, nèigōng) means internal skill. You do slow standing movements and pay attention to what changes inside you.</p>
 <h2>What the hour does</h2>
 <p>Saturday, 10 am. You take your place on the floor, and the first movement is slow enough that you can notice what it does to you, in your breath, in your hands, in your spine. The teacher asks what you see, hear and feel right now. You answer, you adjust one thing, and you run the movement again.</p>
 <p>By eleven you have three to five movements, each paired with a state you can practise calling back on Tuesday afternoon at your desk, with no room, no music and no teacher.</p>
@@ -33,7 +34,7 @@ INDEX_BODY = f"""
 <p>We teach it in plain language, from Daoist philosophy and from what you notice in your own body. You do the work and you judge the results. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
 
 <h2 id="teacher">Who teaches</h2>
-<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. He trained directly under Robert Youngs, Director of IIMQ Canada, and received the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) Daoist transmission from him. He is a Wu (<span class="zh" lang="zh-Hant">巫</span>), a ritual priest of the old Chinese shamanic tradition, and a Daoist priest of the Mao Shan Shangqing lineage. His spiritual master is Andrieh Vitimus. He has practised qigong seriously since 2008 and is an instructor at multiple TCM colleges in Ontario.</p>
+<p>Classes are taught by Zachary Lui, Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson. He trained directly under Robert Youngs, Director of IIMQ Canada, and received the Mao Shan Shangqing (<span class="zh" lang="zh-Hant">茅山上清</span>) Daoist transmission from him. He is a Wu (<span class="zh" lang="zh-Hant">巫</span>), a ritual priest of the old Chinese shamanic tradition, and a Daoist priest of that lineage. His spiritual master is Andrieh Vitimus. He has practised qigong since 2008, was an invited lecturer on qigong at Penn State University in 2022, presented as Qigong Master at the World Tai Chi &amp; Qigong Summit in April 2024, and is an instructor at multiple TCM colleges in Ontario.</p>
 <figure class="lineage" aria-labelledby="lineage-cap">
 <div class="lines">
 <section class="line" aria-label="Daoist transmission">
@@ -276,7 +277,7 @@ PAGES = [
       title="Qigong and Neigong Classes in Toronto | Toronto Qigong",
       desc="Neigong and qigong classes in Toronto and live online. Saturdays 10 to 11 am at 255 Broadview Ave, in person first, then online. Private lessons too.",
       h1="Qigong and neigong classes in Toronto and online",
-      lede='Toronto Qigong teaches neigong through qigong forms at 255 Broadview Ave in Riverdale, Toronto, and live online, Saturdays 10 to 11 am. Your first class is $20, tax included, in person. Neigong (<span class="zh" lang="zh-Hant">內功</span>, nèigōng) means internal skill. You do slow standing movements and pay attention to what changes inside you.',
+      lede='Toronto Qigong teaches neigong through qigong forms at 255 Broadview Ave in Riverdale, Toronto, and live online, Saturdays 10 to 11 am. Your first class is $20, tax included, in person.',
       body=INDEX_BODY, faqs=INDEX_FAQ),
  dict(slug="neigong-class.html",
       cta_h="Book your first Saturday", cta_p="Pay $20 online by card, tax included. New students come in person for their first two classes. Class starts at 10 am.",
