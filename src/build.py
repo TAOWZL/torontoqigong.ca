@@ -47,7 +47,7 @@ def business_schema():
     s = {"@type":["LocalBusiness","EducationalOrganization"],"@id":SITE["domain"]+"/#school",
          "name":SITE["name"],"url":SITE["domain"]+"/","image":SITE["domain"]+"/assets/img/zachary-lui-hero-980.jpg","telephone":SITE["phone_e164"],"email":SITE["email"],
          "address":a,"areaServed":["Toronto","Riverdale","Leslieville","East York","Canada"],
-         "knowsAbout":["Qigong","Neigong","Baduanjin (Eight Pieces of Brocade)","Fragrant Qigong (Xianggong)","Yijinjing (Sinew Changing Classic)","Huangdi Yinfu Jing","Swimming Dragon (Youlonggong)","Yang style Taijiquan","Six Healing Sounds","Microcosmic Orbit"],
+         "knowsAbout":["Qigong","Neigong","Baduanjin (Eight Pieces of Brocade)","Fragrant Qigong (Xianggong)","Yijinjing (Sinew Changing Classic)","Huangdi Yinfu Jing","Standing Post (Zhan zhuang)","Swimming Dragon (Youlonggong)","Yang style Taijiquan","Six Healing Sounds","Microcosmic Orbit"],
          "parentOrganization":{"@type":"Organization","name":SITE["operator"],"url":"https://wujixuan.ca/"},
          "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"11:00"}],
          "description":"Neigong and qigong classes in Toronto at 255 Broadview Ave and live online. Saturday group class in person and online, private lessons in person or online through the week.",
