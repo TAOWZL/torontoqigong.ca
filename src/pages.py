@@ -93,7 +93,7 @@ CLASS_BODY = """
 <img src="/assets/img/fragrant-state-760.jpg" srcset="/assets/img/fragrant-state-480.jpg 480w, /assets/img/fragrant-state-760.jpg 760w" sizes="(max-width: 600px) 100vw, 320px" width="760" height="950" alt="Zachary Lui in a red robe, hands held low in front of the body in a Fragrant Qigong posture, at 255 Broadview Ave" loading="lazy"></picture>
 <figcaption>Fragrant Qigong (<span class="zh" lang="zh-Hant">香功</span>). Hands low, attention held.</figcaption>
 </figure>
-<p>The Saturday class is a neigong class. We use qigong forms as the way in and spend the hour on what happens inside them. It runs in person at our Broadview Avenue school and live online at the same time, with the same coaching for both rooms.</p>
+<p>The Saturday class is a neigong class. We use <a href="/qigong-forms.html">qigong forms</a> as the way in and spend the hour on what happens inside them. It runs in person at our Broadview Avenue school and <a href="/online-qigong-class.html">live online</a> at the same time, with the same coaching for both rooms.</p>
 
 <h2>How the hour runs</h2>
 <ol class="steps">
@@ -107,7 +107,7 @@ CLASS_BODY = """
 <p>This class spends its time on what each movement does to your state.</p>
 
 <h2>Booking your first class</h2>
-<p>Your first Saturday is $20, tax included, in person at 255 Broadview Ave. <a href="@@TRIAL_URL@@">Book your first class</a> and pay online by card. It covers one class. Your second class is also in person, as a $30 plus HST drop-in or part of the Silver membership, the monthly plan, and after that you can join online any week. If you can only join online, start with a one-hour private lesson online, booked by text at 416-595-5525. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
+<p>Your first Saturday is $20, tax included, in person at 255 Broadview Ave. <a href="@@TRIAL_URL@@">Book your first class</a> and pay online by card. It covers one class. Your second class is also in person, as a $30 plus HST drop-in or part of the <a href="/qigong-class-cost.html">Silver membership</a>, the monthly plan, and after that you can join online any week. If you can only join online, start with a one-hour <a href="/private-qigong-lessons.html">private lesson online</a>, booked by text at 416-595-5525. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
 """
 
 PRIVATE_FAQ = [
@@ -121,19 +121,19 @@ PRIVATE_BODY = """
 <p>Private lessons are one-to-one neigong coaching at 255 Broadview Ave or online. They run through the week, Tuesday to Sunday, by appointment.</p>
 
 <h2>Why train privately</h2>
-<p>A private lesson puts all of the coaching on your own state and movements. People book them to train one state in depth, or to get the Saturday movements right before adding more.</p>
+<p>A private lesson puts all of the coaching on your own state and movements. People book them to train one state in depth, or to get the <a href="/neigong-class.html">Saturday movements</a> right before adding more.</p>
 
 <h2>How a private lesson works</h2>
 <ol class="steps">
 <li><b>Name the state.</b> We start with what you want to be able to call up, and when you need it.</li>
-<li><b>Find it in a movement.</b> We pick one or two qigong movements and work with them until you can find the state in your body.</li>
+<li><b>Find it in a movement.</b> We pick one or two <a href="/qigong-forms.html">qigong movements</a> and work with them until you can find the state in your body.</li>
 <li><b>Map it.</b> We go through sight, sound, feeling, smell and taste while you are in the state, so you have a way to find it again.</li>
 <li><b>Anchor it.</b> The movement is trained as the trigger, and we test it, step out of the state, and test again.</li>
 <li><b>Practise it.</b> You leave with a short practice to repeat between lessons.</li>
 </ol>
 
 <h2>Rates and booking</h2>
-<p>A private lesson is one hour, $150 plus HST, in person at 255 Broadview Ave or online. Text or call 416-595-5525 to book. Private sessions are paid at booking. Members of the Silver membership, the monthly plan, already get one private session each month, either a one-hour Reiki session or a 30-minute divination coaching session, as part of the $150 plus HST membership.</p>
+<p>A private lesson is one hour, $150 plus HST, in person at 255 Broadview Ave or online. Text or call 416-595-5525 to book. Private sessions are paid at booking. Members of the <a href="/qigong-class-cost.html">Silver membership</a>, the monthly plan, already get one private session each month, either a one-hour Reiki session or a 30-minute divination coaching session, as part of the $150 plus HST membership.</p>
 """
 
 ONLINE_FAQ = [
@@ -143,7 +143,7 @@ ONLINE_FAQ = [
 ]
 
 ONLINE_BODY = """
-<p>The Saturday neigong class streams live from our Toronto school every week. Online students join the same class as the people in the room, at the same time. Online students start with one private lesson online, so the method is set before the first live class.</p>
+<p>The <a href="/neigong-class.html">Saturday neigong class</a> streams live from our Toronto school every week. Online students join the same class as the people in the room, at the same time. Online students start with one private lesson online, so the method is set before the first live class.</p>
 
 
 <h2>Why the class is live</h2>
@@ -170,7 +170,7 @@ COST_BODY = """
 <p>Three prices cover the group program.</p>
 
 <div class="price"><h2>First class</h2><div class="amt">$20 <small>tax included</small></div>
-<div><p>One Saturday neigong class in person at 255 Broadview Ave. It covers one class; after it, each class is a $30 + HST drop-in or part of the Silver membership. New students take their first two classes in person; online-only students start with a one-hour private lesson online instead.</p><p><a class="btn" href="@@TRIAL_URL@@">Book your first class</a></p></div></div>
+<div><p>One <a href="/neigong-class.html">Saturday neigong class</a> in person at 255 Broadview Ave. It covers one class; after it, each class is a $30 + HST drop-in or part of the Silver membership. New students take their first two classes in person; <a href="/online-qigong-class.html">online-only students</a> start with a one-hour private lesson online instead.</p><p><a class="btn" href="@@TRIAL_URL@@">Book your first class</a></p></div></div>
 
 <div class="price"><h2>Drop-in class</h2><div class="amt">$30 <small>+ HST</small></div>
 <div><p>One Saturday neigong class after your first class, in person (online after two in-person classes or one private lesson online), with no monthly commitment. Text or call 416-595-5525 to book; pay in person or by e-transfer.</p></div></div>
@@ -201,7 +201,7 @@ NEIGONG_FAQ = [
 ]
 
 NEIGONG_BODY = f"""
-<p><span class="zh" lang="zh-Hant">內功</span> nèigōng means internal skill. Qigong <span class="zh" lang="zh-Hant">氣功</span> qìgōng means skill with qi (<span class="zh" lang="zh-Hant">氣</span>), the Chinese word for breath or vital energy. The two words overlap. At Toronto Qigong we teach neigong through qigong forms, with the class time spent on the internal side of each movement.</p>
+<p><span class="zh" lang="zh-Hant">內功</span> nèigōng means internal skill. Qigong <span class="zh" lang="zh-Hant">氣功</span> qìgōng means skill with qi (<span class="zh" lang="zh-Hant">氣</span>), the Chinese word for breath or vital energy. The two words overlap. At Toronto Qigong we teach neigong through <a href="/qigong-forms.html">qigong forms</a>, with the class time spent on the internal side of each movement.</p>
 
 <h2>Neigong as we teach it</h2>
 <p>We teach neigong in three steps.</p>
@@ -259,7 +259,7 @@ FORMS_BODY = '''
 </ul>
 
 <h2>How the forms are used in class</h2>
-<p>A Saturday class takes three to five movements from a form and coaches where attention sits and what the breath does in each one. The form gives you the shape. The coaching also covers how to map the state that a movement produces across the five senses so you can return to it. Forms are taught in class, in person or live online, with the teacher watching and adjusting. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
+<p>A <a href="/neigong-class.html">Saturday class</a> takes three to five movements from a form and coaches where attention sits and what the breath does in each one. The form gives you the shape. The coaching also covers how to map the state that a movement produces across the five senses so you can return to it. Forms are taught in class, in person or <a href="/online-qigong-class.html">live online</a>, with the teacher watching and adjusting. <a href="/what-is-neigong.html">How we teach neigong.</a></p>
 <p>Classes are a practice of attention and state and are not medical advice. For any health concern, talk with your doctor.</p>
 '''
 
@@ -305,7 +305,7 @@ PAGES = [
       lede="First class $20, tax included. Drop-in $30 plus HST. The Silver membership, the monthly plan, is $150 plus HST a month, with Saturday Reiki training, one private session and Queen City Curio classes.",
       body=COST_BODY, faqs=COST_FAQ),
  dict(slug="what-is-neigong.html",
-      cta_h="Try the method in class", cta_p="The Saturday class teaches the three steps above. Your first class is $20, tax included, in person, paid online by card.",
+      cta_h="Try the method in class", cta_p='The <a href="/neigong-class.html">Saturday class</a> teaches the three steps above. Your first class is $20, tax included, in person, paid online by card.',
       title="What Is Neigong? Neigong vs Qigong | Toronto Qigong",
       desc="What neigong is, how it differs from qigong, and how Toronto Qigong teaches it: produce a state, map it across the five senses, anchor it to movement.",
       h1="What is neigong?",
