@@ -276,29 +276,34 @@ def check_seats_note():
 def main():
     check_seats_note()
     os.makedirs(OUT, exist_ok=True)
-    urls = []
+    # render everything first: a failed check must not leave half-written pages behind,
+    # or the next build would see them as unchanged and keep a stale lastmod
+    rendered = []
+    for p in PAGES:
+        url = SITE["domain"] + "/" + ("" if p["slug"]=="index.html" else p["slug"])
+        rendered.append((p["slug"], url, page(**p)))
+    # 404 (real 404; host must serve it with status 404)
+    nf = page(slug="404.html", title="Page not found | Toronto Qigong", desc="This page does not exist.",
+              h1="That page is not here", lede="The link may be old. The class schedule, prices and booking are one click away.",
+              body='<p>Try the <a href="/">home page</a>, the <a href="/neigong-class.html">Saturday class</a> or <a href="/qigong-class-cost.html">prices</a>.</p>', crumbs=False)
     # lastmod moves only when a page's HTML actually changes, so crawlers can trust it
     old_lastmod = {}
     sm_path = os.path.join(OUT, "sitemap.xml")
     if os.path.exists(sm_path):
         old_lastmod = dict(re.findall(r"<loc>(.*?)</loc><lastmod>(.*?)</lastmod>", open(sm_path).read()))
-    lastmod = {}
-    for p in PAGES:
-        html = page(**p)
-        path = os.path.join(OUT, p["slug"])
-        url = SITE["domain"] + "/" + ("" if p["slug"]=="index.html" else p["slug"])
+    urls, lastmod = [], {}
+    for slug, url, html in rendered:
+        path = os.path.join(OUT, slug)
         unchanged = os.path.exists(path) and open(path, encoding="utf-8").read() == html
         lastmod[url] = old_lastmod.get(url, TODAY) if unchanged else TODAY
-        with open(path, "w", encoding="utf-8") as f: f.write(html)
         urls.append(url)
-    # 404 (real 404; host must serve it with status 404)
-    nf = page(slug="404.html", title="Page not found | Toronto Qigong", desc="This page does not exist.",
-              h1="That page is not here", lede="The link may be old. The class schedule, prices and booking are one click away.",
-              body='<p>Try the <a href="/">home page</a>, the <a href="/neigong-class.html">Saturday class</a> or <a href="/qigong-class-cost.html">prices</a>.</p>', crumbs=False)
-    open(os.path.join(OUT,"404.html"),"w",encoding="utf-8").write(nf)
+    # write the sitemap before the pages: if a page write fails, its date is already today
     sm = ['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{u}</loc><lastmod>{lastmod[u]}</lastmod></url>" for u in urls] + ["</urlset>"]
-    open(os.path.join(OUT,"sitemap.xml"),"w").write("\n".join(sm)+"\n")
+    open(sm_path,"w").write("\n".join(sm)+"\n")
+    for slug, url, html in rendered:
+        with open(os.path.join(OUT, slug), "w", encoding="utf-8") as f: f.write(html)
+    open(os.path.join(OUT,"404.html"),"w",encoding="utf-8").write(nf)
     open(os.path.join(OUT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE['domain']}/sitemap.xml\n")
     print("built", len(urls), "pages")
 
