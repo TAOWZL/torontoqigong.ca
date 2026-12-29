@@ -7,7 +7,7 @@ YIN_SOURCE = """<figure class="source">
 
 INDEX_FAQ = [
  ("Where is Toronto Qigong?", "255 Broadview Ave, ground floor, Toronto. Use the commercial door. The door beside it is residential."),
- ("When is the group class?", "Saturdays from 10 to 11 am. It runs in person at 255 Broadview and live online at the same time. New students take their first two classes in person. If you can only join online, start with a one-hour private lesson online."),
+ ("When is the group class?", "Saturdays from 10 to 11 am. It runs in person at 255 Broadview Ave and live online at the same time. New students take their first two classes in person. If you can only join online, start with a one-hour private lesson online."),
  ("How much does it cost?", "Your first class is $20, tax included, in person. After it, a single drop-in class is $30 plus HST. Ongoing students join the Silver membership at $150 plus HST per month."),
 ]
 
@@ -63,7 +63,7 @@ INDEX_BODY = f"""
 <section class="way">
 <h3><a href="/neigong-class.html">Saturday neigong class</a></h3>
 <p class="way-meta">Saturdays, 10 to 11 am<br>First class $20 in person, tax included</p>
-<p>One hour. In person at 255 Broadview, or live online after two in-person classes or one private lesson online.</p>
+<p>One hour. In person at 255 Broadview Ave, or live online after two in-person classes or one private lesson online.</p>
 </section>
 <section class="way">
 <h3><a href="/private-qigong-lessons.html">Private lessons</a></h3>
