@@ -137,20 +137,24 @@ PRIVATE_BODY = """
 """
 
 ONLINE_FAQ = [
+ ("Can I join from outside Toronto?", "Yes. The class streams live, so you can join from another city or province. It starts at 10 am Toronto time, which is 7 am Pacific, 8 am Mountain and 9 am Central."),
+ ("Is this a recorded course?", "No. You join the Saturday class as it happens, and the teacher coaches you during the hour."),
  ("What do I need for the online class?", "A device that can join a live class, a stable connection, and enough floor space to stand and step."),
  ("How do I start online?", "With a one-hour private lesson online ($150 plus HST), which sets up the method so the live class works from home. After that, join the Saturday class live with the Silver membership at $150 plus HST a month, or a $30 plus HST drop-in. The $20 first class is in person only."),
  ("What time zone is the class in?", "Toronto time, Eastern. Saturdays from 10 to 11 am."),
 ]
 
 ONLINE_BODY = """
-<p>The <a href="/neigong-class.html">Saturday neigong class</a> streams live from our Toronto school every week. Online students join the same class as the people in the room, at the same time. Online students start with one private lesson online, so the method is set before the first live class.</p>
-
+<p>The <a href="/neigong-class.html">Saturday neigong class</a> streams live from our Toronto school every week. Online students join the same class as the people in the room, at the same time. Each class covers three to five <a href="/qigong-forms.html">qigong movements</a>. Online students start with one private lesson online, so the method is set before the first live class.</p>
 
 <h2>Why the class is live</h2>
 <p>Neigong is coached. Joining live lets the teacher see how you are moving, ask what you are noticing, and adjust one thing at a time.</p>
 
 <h2>Setting up at home</h2>
 <p>Clear enough space to stand with your arms out and take a step in any direction. Wear clothes you can move in.</p>
+
+<h2 id="teacher">Who teaches</h2>
+<p>Zachary Lui teaches the room and the online students together. He is a Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), trained directly under Robert Youngs, Director of IIMQ Canada, and has practised qigong since 2008. He presented at the <a href="https://www.worldtaichiqigongsummit.com/presenters">World Tai Chi &amp; Qigong Summit</a> in April 2024. <a href="/what-is-neigong.html#teacher">Full biography.</a></p>
 
 <h2>Private lessons online</h2>
 <p>One-to-one lessons are also available online, Tuesday to Sunday by appointment. They use the same five-senses method as in person. <a href="/private-qigong-lessons.html">How private lessons work.</a></p>
@@ -292,10 +296,10 @@ PAGES = [
       body=PRIVATE_BODY, faqs=PRIVATE_FAQ),
  dict(slug="online-qigong-class.html",
       cta_h="Start online with a private lesson", cta_p="Text 416-595-5525 to book a one-hour private lesson online. After it, join the Saturday class live.",
-      title="Online Qigong and Neigong Classes, Live | Toronto Qigong",
+      title="Live Online Neigong and Qigong Classes | Toronto Qigong",
       desc="Live online neigong and qigong classes from Toronto: the Saturday group class at 10 am Eastern, after a one-hour private lesson online.",
-      h1="Online qigong and neigong classes",
-      lede="The Saturday class streams live from Toronto, coached in real time, Saturdays 10 to 11 am Eastern.",
+      h1="Live online neigong and qigong classes",
+      lede="Toronto Qigong teaches a live online neigong class every Saturday from 10 to 11 am Eastern. You are coached in real time, alongside the students in the room in Toronto.",
       body=ONLINE_BODY, faqs=ONLINE_FAQ),
  dict(slug="qigong-class-cost.html",
       cta_h="Start with your first class", cta_p="$20, tax included, for one Saturday class in person, paid online by card.",
