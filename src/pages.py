@@ -143,7 +143,7 @@ PRIVATE_BODY = """
 """
 
 ONLINE_FAQ = [
- ("Can I join from outside Toronto?", "Yes, from anywhere in Canada. Start with a one-hour private lesson online ($150 plus HST), then join the Saturday class live at 10 am Toronto time."),
+ ("Can I join from outside Toronto?", "Yes, from anywhere in Canada. Start with a one-hour private lesson online ($150 plus HST), then join the Saturday class live at 10 am Toronto time, with a $30 plus HST drop-in or the Silver membership."),
  ("What do I need for the online class?", "A device that can join a live class, a stable connection, and enough floor space to stand and step."),
  ("How do I start online?", "With a one-hour private lesson online ($150 plus HST), which sets up the method so the live class works from home. After that, join the Saturday class live with the Silver membership at $150 plus HST a month, or a $30 plus HST drop-in. The $20 first class is in person only."),
  ("What time zone is the class in?", "Toronto time, Eastern. Saturdays from 10 to 11 am."),
