@@ -7,7 +7,7 @@ YIN_SOURCE = """<figure class="source">
 
 INDEX_FAQ = [
  ("Where is Toronto Qigong?", "255 Broadview Ave, ground floor, Toronto. Use the commercial door. The door beside it is residential."),
- ("When is the group class?", "Saturdays from 10 to 11 am. It runs in person at 255 Broadview and live online at the same time. New students take their first two classes in person. If you can only join online, start with a one-hour private lesson online."),
+ ("When is the group class?", "Saturdays from 10 to 11 am. It runs in person at 255 Broadview Ave and live online at the same time. New students take their first two classes in person. If you can only join online, start with a one-hour private lesson online."),
  ("How much does it cost?", "Your first class is $20, tax included, in person. After it, a single drop-in class is $30 plus HST. Ongoing students join the Silver membership at $150 plus HST per month."),
 ]
 
@@ -63,7 +63,7 @@ INDEX_BODY = f"""
 <section class="way">
 <h3><a href="/neigong-class.html">Saturday neigong class</a></h3>
 <p class="way-meta">Saturdays, 10 to 11 am<br>First class $20 in person, tax included</p>
-<p>One hour. In person at 255 Broadview, or live online after two in-person classes or one private lesson online.</p>
+<p>One hour. In person at 255 Broadview Ave, or live online after two in-person classes or one private lesson online.</p>
 </section>
 <section class="way">
 <h3><a href="/private-qigong-lessons.html">Private lessons</a></h3>
@@ -80,6 +80,9 @@ INDEX_BODY = f"""
 """
 
 CLASS_FAQ = [
+ ("Where can I take a neigong class in Toronto?", "At Toronto Qigong, 255 Broadview Ave, ground floor, in Riverdale. The class runs every Saturday from 10 to 11 am. Your first class is $20, tax included, in person."),
+ ("Do I need qigong or tai chi experience?", "No. The movements are slow and done standing, and you are coached at your own level, whether you are new or have practised a form for years."),
+ ("What is the difference between neigong and qigong?", 'Neigong means internal skill and qigong means skill with qi. In our class the qigong form is the movement, and neigong is the work on attention, breath and state inside it. <a href="/what-is-neigong.html">More on neigong and qigong.</a>'),
  ("What should I wear?", "Clothes you can move and stand in for an hour."),
  ("Can I drop in after my first class?", "Yes. A drop-in class is $30 plus HST. For weekly training, the Silver membership at $150 plus HST a month covers every Saturday class and more."),
  ("What if I miss a Saturday?", "Come the next one. The membership is monthly and missed classes do not carry into the next month."),
@@ -93,7 +96,7 @@ CLASS_BODY = """
 <img src="/assets/img/fragrant-state-760.jpg" srcset="/assets/img/fragrant-state-480.jpg 480w, /assets/img/fragrant-state-760.jpg 760w" sizes="(max-width: 600px) 100vw, 320px" width="760" height="950" alt="Zachary Lui in a red robe, hands held low in front of the body in a Fragrant Qigong posture, at 255 Broadview Ave" loading="lazy"></picture>
 <figcaption>Fragrant Qigong (<span class="zh" lang="zh-Hant">香功</span>). Hands low, attention held.</figcaption>
 </figure>
-<p>The Saturday class is a neigong class. We use <a href="/qigong-forms.html">qigong forms</a> as the way in and spend the hour on what happens inside them. It runs in person at our Broadview Avenue school and <a href="/online-qigong-class.html">live online</a> at the same time, with the same coaching for both rooms.</p>
+<p>Neigong (<span class="zh" lang="zh-Hant">內功</span>, nèigōng) means internal skill. We use <a href="/qigong-forms.html">qigong forms</a> as the way in and spend the hour on what happens inside them. The class runs in person at our Broadview Avenue school and <a href="/online-qigong-class.html">live online</a> at the same time, with the same coaching for both rooms.</p>
 
 <h2>How the hour runs</h2>
 <ol class="steps">
@@ -104,7 +107,10 @@ CLASS_BODY = """
 
 <h2>Who the class suits</h2>
 <p>This class is training. It asks for attention and effort every week, and coaching is given at each person's level. People who already practise a qigong form come for the coaching on what happens inside each movement and for the five-senses method.</p>
-<p>This class spends its time on what each movement does to your state.</p>
+
+<h2 id="teacher">Who teaches</h2>
+<p>Zachary Lui has practised qigong since 2008. He is a Master of Medical Qigong through the International Institute of Medical Qigong (IIMQ), founded by Jerry Alan Johnson, and trained directly under Robert Youngs, Director of IIMQ Canada.</p>
+<p>He presented at the <a href="https://www.worldtaichiqigongsummit.com/presenters">World Tai Chi &amp; Qigong Summit</a> in April 2024 and was an invited lecturer on qigong at Penn State University in 2022. <a href="/what-is-neigong.html#teacher">Full biography.</a></p>
 
 <h2>Booking your first class</h2>
 <p>Your first Saturday is $20, tax included, in person at 255 Broadview Ave. <a href="@@TRIAL_URL@@">Book your first class</a> and pay online by card. It covers one class. Your second class is also in person, as a $30 plus HST drop-in or part of the <a href="/qigong-class-cost.html">Silver membership</a>, the monthly plan, and after that you can join online any week. If you can only join online, start with a one-hour <a href="/private-qigong-lessons.html">private lesson online</a>, booked by text at 416-595-5525. To pay by e-transfer or in person instead, text or call 416-595-5525.</p>
@@ -282,10 +288,10 @@ PAGES = [
       body=INDEX_BODY, faqs=INDEX_FAQ),
  dict(slug="neigong-class.html",
       cta_h="Book your first Saturday", cta_p="Pay $20 online by card, tax included. New students come in person for their first two classes. Class starts at 10 am.",
-      title="Saturday Qigong and Neigong Class in Toronto | Toronto Qigong",
-      desc="Saturday neigong class, 10 to 11 am, 255 Broadview Ave, Toronto, and online. 3 to 5 coached qigong movements. First class $20, tax included, in person.",
-      h1="Saturday neigong class",
-      lede="Saturdays from 10 to 11 am at 255 Broadview Ave and live online. Three to five qigong movements per class, coached for what happens inside each one.",
+      title="Neigong Classes in Toronto, Every Saturday | Toronto Qigong",
+      desc="Neigong classes in Toronto, Saturdays 10 to 11 am at 255 Broadview Ave and live online. Taught by Zachary Lui, Master of Medical Qigong. First class $20.",
+      h1="Neigong classes in Toronto",
+      lede="Toronto Qigong teaches a neigong class every Saturday from 10 to 11 am, at 255 Broadview Ave in Riverdale and live online. Three to five qigong movements per class, coached for what happens inside each one.",
       body=CLASS_BODY, faqs=CLASS_FAQ),
  dict(slug="private-qigong-lessons.html",
       cta_h="Ask about a private lesson", cta_p="Text or call 416-595-5525 with the days that suit you and the state you want to train.",
